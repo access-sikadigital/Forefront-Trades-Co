@@ -40,7 +40,7 @@ export function CompletedProjects() {
       <div className="container-x">
         <SectionHeading
           label="Our work"
-          title="Completed projects."
+          title="Completed projects"
           intro={`${seeTheWork} Tap a project to see its photos.`}
         />
 

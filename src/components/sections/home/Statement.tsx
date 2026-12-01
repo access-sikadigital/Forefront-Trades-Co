@@ -25,7 +25,7 @@ export function Statement() {
             </SplitLines>
             <Reveal stagger={0.08} className="mt-8 space-y-5">
               {statement.text.map((para) => (
-                <p key={para} className="max-w-xl font-display text-[clamp(1.15rem,0.95rem+0.6vw,1.45rem)] leading-[1.4] font-medium tracking-[-0.01em] text-purple">
+                <p key={para} className="max-w-xl font-display text-[clamp(1.15rem,0.95rem+0.6vw,1.45rem)] leading-[1.4] font-normal tracking-[-0.01em] text-purple">
                   {para}
                 </p>
               ))}

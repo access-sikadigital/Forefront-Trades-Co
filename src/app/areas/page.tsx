@@ -60,7 +60,7 @@ export default function AreasPage() {
       {/* Every suburb by council: each name links to its page, with its service pages underneath */}
       <section className="bg-cream-50 py-section">
         <div className="container-x">
-          <SectionHeading label="All 42 suburbs" title="Six councils, one team." intro="Pick your suburb to see what homes there are like and what we build nearby." />
+          <SectionHeading label="All 42 suburbs" title="Six councils, one team" intro="Pick your suburb to see what homes there are like and what we build nearby." />
 
           <Reveal as="ul" stagger={0.06} className="mt-12 grid gap-6 lg:mt-16 lg:grid-cols-2 lg:items-start">
             {serviceArea.map((c) => (

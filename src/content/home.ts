@@ -226,7 +226,7 @@ export const process = [
 
 export const guaranteesHeading = {
   label: "Our guarantees",
-  title: "What's written into your contract.",
+  title: "What's written into your contract",
   // TODO(client): if both warranties are also in the contract, say so here.
   intro: "The fixed price and the finish date are written into your contract. Ask us to show you where.",
   proof: { text: "The project was completed on time and really quickly.", name: "Nicole Brown", source: "Brookfield" },
@@ -251,7 +251,7 @@ export const offer = {
   label: "Included with design & construct",
   amount: 10000,
   amountPrefix: "up to",
-  title: "of interior design, on us.",
+  title: "of interior design, on us",
   // Interior design is delivered with partner studios (AD Lawson Designs / AJL Studio per project reels) — not "in-house".
   text: "Build with us and you'll work through layouts, finishes and selections with the interior designers we partner with. Everything you choose is priced into your fixed price from the start.",
   // Derived from the brief ("layouts, finishes and selections") — TODO(client): confirm exact inclusions.

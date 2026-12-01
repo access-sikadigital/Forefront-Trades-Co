@@ -27,7 +27,7 @@ export const serviceExtras: Record<ServiceSlug, ServiceExtra[]> = {
     {
       type: "cards",
       label: "Kitchen layouts",
-      title: "Three layouts, and when each one works.",
+      title: "Three layouts, and when each one works",
       intro: "Most rooms suit one or two of these. At the first visit we'll tell you which.",
       items: [
         { title: "Island kitchen", text: "A bench you can work at and sit at, between the kitchen and the living area. It needs room to walk around on every side.", image: p("footscray/kitchen-island-run.jpg", "White island kitchen with gas cooktop and herringbone floor, Footscray"), tag: "Footscray" },
@@ -38,7 +38,7 @@ export const serviceExtras: Record<ServiceSlug, ServiceExtra[]> = {
     {
       type: "mosaic",
       label: "The details",
-      title: "Small choices you'll use every day.",
+      title: "Small choices you'll use every day",
       intro: "Gas or induction, brass or black, shaker or flat: you choose each one before anything is ordered.",
       items: [
         { image: p("footscray/cooktop.jpg", "Five-burner gas cooktop in a white benchtop, Footscray"), caption: "Five-burner gas cooktop, Footscray" },
@@ -53,7 +53,7 @@ export const serviceExtras: Record<ServiceSlug, ServiceExtra[]> = {
     {
       type: "cards",
       label: "Which bathroom",
-      title: "Planned around who'll use it.",
+      title: "Planned around who'll use it",
       intro: "One person getting ready, a family at bath time, or guests passing through.",
       items: [
         { title: "Ensuite", href: "/bathroom-renovations/ensuites/", text: "Off the main bedroom, often with a double vanity so two people can get ready at once.", image: p("footscray/ensuite.jpg", "Ensuite with double basins, backlit round mirrors and a frameless shower, Footscray"), tag: "Footscray" },
@@ -64,7 +64,7 @@ export const serviceExtras: Record<ServiceSlug, ServiceExtra[]> = {
     {
       type: "steps",
       label: "How it's built",
-      title: "Six stages, in order.",
+      title: "Six stages, in order",
       intro: "The order matters: get one stage wrong and everything on top of it comes out.",
       image: p("footscray/shower-tiles.jpg", "Shower with sage green tiles and brushed brass fittings, Footscray"),
       steps: [
@@ -86,7 +86,7 @@ export const serviceExtras: Record<ServiceSlug, ServiceExtra[]> = {
     {
       type: "cards",
       label: "Laundry layouts",
-      title: "Where the washer and dryer go.",
+      title: "Where the washer and dryer go",
       intro: "It mostly comes down to how wide the room is.",
       tone: "white",
       items: [
@@ -98,7 +98,7 @@ export const serviceExtras: Record<ServiceSlug, ServiceExtra[]> = {
     {
       type: "feature",
       label: "Altona",
-      title: "A whole laundry in one run.",
+      title: "A whole laundry in one run",
       text: "Putting the front loader under the bench keeps this Altona laundry to one tidy run, with the sink beside it and the window above.",
       image: p("altona/laundry.jpg", "Laundry with a front loader under the bench and a black undermount sink, Altona"),
       points: ["Front loader under the bench", "Deep black undermount sink", "Pull-down mixer", "Tiled splashback to the window"],
@@ -109,7 +109,7 @@ export const serviceExtras: Record<ServiceSlug, ServiceExtra[]> = {
     {
       type: "checks",
       label: "What's covered",
-      title: "From the stumps to the front fence.",
+      title: "From the stumps to the front fence",
       intro: "Not every house needs all of it, but this is what we look at.",
       columns: [
         { title: "Structure and services", items: ["Walls taken out or moved", "Restumping and levelling floors", "Wiring and plumbing renewed", "Drainage replaced where it's failing"] },
@@ -120,7 +120,7 @@ export const serviceExtras: Record<ServiceSlug, ServiceExtra[]> = {
     {
       type: "tour",
       label: "Room by room",
-      title: "Inside one full renovation in Footscray.",
+      title: "Inside one full renovation in Footscray",
       intro: "Eight rooms from one whole-house job. Swipe through.",
       rooms: [
         { room: "Kitchen", text: "Island kitchen opening onto the dining area.", image: p("footscray/kitchen.jpg", "White island kitchen with round dining table, Footscray") },
@@ -139,7 +139,7 @@ export const serviceExtras: Record<ServiceSlug, ServiceExtra[]> = {
     {
       type: "split",
       label: "Up or out",
-      title: "The trade-offs, side by side.",
+      title: "The trade-offs, side by side",
       intro: "Both add space. What you give up is different.",
       options: [
         {
@@ -161,7 +161,7 @@ export const serviceExtras: Record<ServiceSlug, ServiceExtra[]> = {
     {
       type: "feature",
       label: "Footscray",
-      title: "Living that opens onto the yard.",
+      title: "Living that opens onto the yard",
       text: "At the back of the Footscray house, the living areas open through glass doors to the alfresco and the plunge pool.",
       image: p("footscray/pool-rear.jpg", "Plunge pool beside the rear extension, Footscray"),
       points: ["Glass doors from the living area", "Covered alfresco", "Plunge pool with glass fencing", "Weatherboard to match the house"],
@@ -172,7 +172,7 @@ export const serviceExtras: Record<ServiceSlug, ServiceExtra[]> = {
     {
       type: "checks",
       label: "Heritage overlays",
-      title: "What a heritage overlay usually controls.",
+      title: "What a heritage overlay usually controls",
       intro: "A general guide. The schedule to your overlay has the final say.",
       note: "Not sure if you're under an overlay? Look up your address on VicPlan, the Victorian Government's free planning property report.",
       columns: [
@@ -183,7 +183,7 @@ export const serviceExtras: Record<ServiceSlug, ServiceExtra[]> = {
     {
       type: "cards",
       label: "Period homes",
-      title: "Victorian and Edwardian homes in the inner west.",
+      title: "Victorian and Edwardian homes in the inner west",
       tone: "white",
       items: [
         { title: "Victorian", text: "Built before 1901. Cottages and terraces, often with a verandah, cast-iron or timber fretwork and high ceilings. Many have a lean-to kitchen or bathroom at the back, added later and usually the first thing to replace.", tag: "Before 1901" },

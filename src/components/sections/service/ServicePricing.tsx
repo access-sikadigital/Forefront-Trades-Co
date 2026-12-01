@@ -54,7 +54,7 @@ export function ServicePricing({ path }: { path: string }) {
     return (
       <section id="pricing" className="relative scroll-mt-24 bg-cream-50 py-section">
         <div className="container-x">
-          <SectionHeading label="Pricing" title="How this is priced." intro="We price this kind of work after a consultation, not from a published starting rate." />
+          <SectionHeading label="Pricing" title="How this is priced" intro="We price this kind of work after a consultation, not from a published starting rate." />
           <Reveal stagger={0.08} className="mt-10 grid gap-4 lg:mt-14 lg:grid-cols-2 lg:gap-6">
             <div className="flex min-w-0 flex-col rounded-[6px] bg-white p-6 ring-1 ring-purple/8 sm:p-7">
               <p className="label !text-[0.66rem] !tracking-[0.14em] text-purple/60">Price basis</p>
@@ -77,7 +77,7 @@ export function ServicePricing({ path }: { path: string }) {
   return (
     <section id="pricing" className="relative scroll-mt-24 bg-cream-50 py-section">
       <div className="container-x">
-        <SectionHeading label="Pricing" title="Starting prices by range." intro={priceCopy.qualifier} />
+        <SectionHeading label="Pricing" title="Starting prices by range" intro={priceCopy.qualifier} />
 
         <h3 className="mt-10 font-display text-xl font-semibold text-purple lg:mt-14">{row.label} starting prices</h3>
         <Reveal as="ul" stagger={0.06} className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-5">

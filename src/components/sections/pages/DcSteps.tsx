@@ -15,7 +15,7 @@ export function DcSteps() {
       <div className="container-x">
         <SectionHeading
           label="Our process"
-          title="Design, construct, handover."
+          title="Design, construct, handover"
           intro="One team takes your home from a first conversation to the final walkthrough. Two checkpoints sit between design and building: an agreed contract, and everything ready to start."
         />
 

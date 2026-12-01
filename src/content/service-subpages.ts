@@ -66,7 +66,7 @@ const secondStorey: { page: ServicePage; extras: ServiceExtra[] } = {
     },
     focus: {
       label: "Can your house carry it?",
-      title: "Every second storey starts underneath.",
+      title: "Every second storey starts underneath",
       intro:
         "Your house was built to hold up a roof. A floor of bedrooms is a much heavier load. Before anything is drawn, a structural engineer works out what your footings and walls can carry, and what has to be added so they can carry more.",
       points: [
@@ -78,7 +78,7 @@ const secondStorey: { page: ServicePage; extras: ServiceExtra[] } = {
     },
     proof: {
       label: "Built upwards",
-      title: "Going up in Footscray and Bundoora.",
+      title: "Going up in Footscray and Bundoora",
       // TODO(client): add photos of the Bundoora double-storey extension (steel beams) and any other second storeys.
       items: [
         {
@@ -92,7 +92,7 @@ const secondStorey: { page: ServicePage; extras: ServiceExtra[] } = {
     },
     cost: {
       label: "Price factors",
-      title: "Where the money goes when you build up.",
+      title: "Where the money goes when you build up",
       intro: "The engineer sizes the structure before we price the job, so the steel is already counted in your fixed price.",
       factors: [
         { title: "What's under the house", text: "Footings that can take the extra load cost less than ones that need new pads or underpinning." },
@@ -113,7 +113,7 @@ const secondStorey: { page: ServicePage; extras: ServiceExtra[] } = {
     {
       type: "checks",
       label: "Before the drawings",
-      title: "What we look at before anyone draws a stair.",
+      title: "What we look at before anyone draws a stair",
       intro: "General guidance. The engineer's report and your council have the final say.",
       columns: [
         { title: "The structure", items: ["Footings and stumps", "Wall framing and where loads can come down", "The roof, and how much of it has to come off", "Room for steel beams and posts"] },
@@ -124,7 +124,7 @@ const secondStorey: { page: ServicePage; extras: ServiceExtra[] } = {
     {
       type: "steps",
       label: "The build, in order",
-      title: "How a second storey goes on.",
+      title: "How a second storey goes on",
       intro: "The usual order for a new upper floor. Your engineer's design can change the details.",
       steps: [
         { title: "Engineer's assessment", text: "The engineer looks at what's holding up the house now and what the new floor will need." },
@@ -163,7 +163,7 @@ const groundFloor: { page: ServicePage; extras: ServiceExtra[] } = {
     },
     focus: {
       label: "Before you give up the yard",
-      title: "Decide what the yard is still for.",
+      title: "Decide what the yard is still for",
       intro:
         "Building out spends backyard to buy floor space. Settle what the outside still has to do, whether that's the washing line, the kids, a pool or the dog, and the shape of the extension follows.",
       points: [
@@ -175,7 +175,7 @@ const groundFloor: { page: ServicePage; extras: ServiceExtra[] } = {
     },
     proof: {
       label: "Out the back",
-      title: "Living rooms that open to the outside.",
+      title: "Living rooms that open to the outside",
       // TODO(client): add photos of a completed single-storey ground floor extension. Footscray's extension is two storeys;
       // the photos here show its ground-level rooms and are captioned for what they show.
       items: [
@@ -190,7 +190,7 @@ const groundFloor: { page: ServicePage; extras: ServiceExtra[] } = {
     },
     cost: {
       label: "Price factors",
-      title: "What sets the price of building out.",
+      title: "What sets the price of building out",
       intro: "Size is the obvious one. These four are the ones people don't see coming.",
       factors: [
         { title: "Soil and footings", text: "The soil report decides how deep the footings go, and a raised timber floor is built differently from a slab." },
@@ -212,7 +212,7 @@ const groundFloor: { page: ServicePage; extras: ServiceExtra[] } = {
     {
       type: "cards",
       label: "Shapes",
-      title: "Three ways to build out.",
+      title: "Three ways to build out",
       intro: "Which one suits depends on where your block has room to spare.",
       tone: "white",
       items: [
@@ -224,7 +224,7 @@ const groundFloor: { page: ServicePage; extras: ServiceExtra[] } = {
     {
       type: "tour",
       label: "Footscray",
-      title: "From the sitting room to the pool.",
+      title: "From the sitting room to the pool",
       intro: "Three ground-level stops at the back of the Footscray house.",
       rooms: [
         { room: "Inside", text: "Sliding doors take you from the sitting room straight out to the pool.", image: p("footscray/living-to-pool.jpg", "Sitting room with herringbone floor, a desk and sliding doors to the pool, Footscray") },
@@ -260,7 +260,7 @@ const ensuites: { page: ServicePage; extras: ServiceExtra[] } = {
     },
     focus: {
       label: "Small room, big decisions",
-      title: "An ensuite has less room to get wrong.",
+      title: "An ensuite has less room to get wrong",
       intro:
         "Many ensuites are carved out of a bedroom or a robe, so the room is tight before you start. The layout decides whether it feels like a bathroom or a cupboard with a shower in it.",
       image: p("footscray/bathroom-2.jpg", "Walk-in shower behind a fixed glass panel, beside a wall-hung vanity and round mirror, Footscray"),
@@ -273,14 +273,14 @@ const ensuites: { page: ServicePage; extras: ServiceExtra[] } = {
     },
     proof: {
       label: "From our clients",
-      title: "What our clients say.",
+      title: "What our clients say",
       // TODO(client): add more ensuite photos (only the Footscray ensuite is photographed so far).
       items: [],
       quotes: [quotes.chris, quotes.pat],
     },
     cost: {
       label: "Price factors",
-      title: "What changes the price of an ensuite.",
+      title: "What changes the price of an ensuite",
       intro: "The room is small, so a handful of decisions carry most of the cost.",
       factors: [
         { title: "Finding the space", text: "Turning part of a bedroom or robe into an ensuite means new walls, a door and a waterproofed floor where the carpet was." },
@@ -302,7 +302,7 @@ const ensuites: { page: ServicePage; extras: ServiceExtra[] } = {
     {
       type: "checks",
       label: "Before the plans",
-      title: "What to settle first, and what can wait.",
+      title: "What to settle first, and what can wait",
       intro: "The first list moves pipes and walls, so it's settled before the plans are drawn. The second can wait until selections.",
       columns: [
         { title: "Decide first", items: ["Where the space comes from: the bedroom, a robe or a new wall", "Where the shower goes, so the floor can fall to the drain", "One basin or two", "Whether the toilet sits behind a partition", "A floating vanity or one on the floor"] },
@@ -312,7 +312,7 @@ const ensuites: { page: ServicePage; extras: ServiceExtra[] } = {
     {
       type: "mosaic",
       label: "Details",
-      title: "Finishes that suit a smaller room.",
+      title: "Finishes that suit a smaller room",
       intro: "From two bathrooms we've built, in Footscray and Altona. Every one of these works at ensuite size.",
       items: [
         { image: p("footscray/shower-tiles.jpg", "Shower with sage green stacked tiles, a frameless glass panel and a brushed brass rail shower, Footscray"), caption: "Sage stacked tiles, brass rail shower, Footscray" },

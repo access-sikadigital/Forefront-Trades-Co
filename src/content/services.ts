@@ -89,7 +89,7 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
     },
     focus: {
       label: "What we plan first",
-      title: "Fridge, bins, pantry. Then the benchtop.",
+      title: "Fridge, bins, pantry. Then the benchtop",
       intro:
         "The kitchens people regret usually look fine. The fridge door hits the island, or the pantry is too shallow to use. We work out the layout at design stage, before a cabinet is made.",
       image: { src: "/images/projects/footscray/kitchen-galley.jpg", alt: "Galley run with gas cooktop, white shaker cabinetry and window splashback, Footscray" },
@@ -102,7 +102,7 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
     },
     proof: {
       label: "Recent kitchens",
-      title: "Kitchens we've built.",
+      title: "Kitchens we've built",
       items: [
         { image: { src: "/images/projects/footscray/kitchen-dining.jpg", alt: "White kitchen and timber dining setting, Footscray" }, suburb: "Footscray", caption: "Kitchen and dining, full renovation", href: "/projects/footscray/" },
         { image: { src: "/images/projects/altona/kitchen.jpg", alt: "Galley kitchen with induction cooktop and integrated oven, Altona" }, suburb: "Altona", caption: "Galley kitchen, integrated appliances", href: "/projects/altona/" },
@@ -111,7 +111,7 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
     },
     cost: {
       label: "Price factors",
-      title: "What moves the price of a kitchen.",
+      title: "What moves the price of a kitchen",
       // TODO(client): add ballpark ranges (e.g. "most kitchens we build land between $X and $Y").
       intro: "Two kitchens the same size can be far apart in price. These four things move it most.",
       factors: [
@@ -154,7 +154,7 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
     },
     focus: {
       label: "What we get right first",
-      title: "The parts of a bathroom you never see.",
+      title: "The parts of a bathroom you never see",
       intro:
         "Tiles and tapware are the fun part. Whether a bathroom lasts is decided underneath them: the falls, the waterproofing and the drains. That's where we start.",
       image: { src: "/images/projects/footscray/bathroom-2.jpg", alt: "Walk-in shower with round mirror and white vanity, Footscray" },
@@ -168,7 +168,7 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
     },
     proof: {
       label: "Recent bathrooms",
-      title: "Bathrooms we've built.",
+      title: "Bathrooms we've built",
       items: [
         { image: { src: "/images/projects/footscray/ensuite.jpg", alt: "Ensuite with double basins, backlit round mirrors and frameless shower, Footscray" }, suburb: "Footscray", caption: "Ensuite, double vanity", href: "/projects/footscray/" },
         { image: { src: "/images/projects/altona/vanity.jpg", alt: "Black curved vanity with vessel basin and white finger tiles, Altona" }, suburb: "Altona", caption: "Bathroom and powder room", href: "/projects/altona/" },
@@ -178,7 +178,7 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
     },
     cost: {
       label: "Price factors",
-      title: "What moves the price of a bathroom.",
+      title: "What moves the price of a bathroom",
       // TODO(client): add ballpark ranges per bathroom type (ensuite / main / powder room).
       intro: "A powder room and a main bathroom are different jobs. Most of the gap in price comes down to these four things.",
       factors: [
@@ -221,7 +221,7 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
     },
     focus: {
       label: "What it has to hold",
-      title: "A small room with a long list.",
+      title: "A small room with a long list",
       intro:
         "A washer, a dryer, a tub, the baskets, the mop and everything you'd rather not look at. A laundry has to hold all of it, so we plan it the way we plan a kitchen.",
       points: [
@@ -233,7 +233,7 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
     },
     proof: {
       label: "Recent laundries",
-      title: "Laundries we've built.",
+      title: "Laundries we've built",
       items: [
         { image: { src: "/images/projects/footscray/laundry-wide.jpg", alt: "Laundry with a long white benchtop and storage, Footscray" }, suburb: "Footscray", caption: "Long bench with storage underneath", href: "/projects/footscray/" },
         { image: { src: "/images/projects/altona/laundry-sink.jpg", alt: "Black undermount laundry sink with pull-down mixer, Altona" }, suburb: "Altona", caption: "Black undermount sink and pull-down mixer", href: "/projects/altona/" },
@@ -243,7 +243,7 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
     },
     cost: {
       label: "Price factors",
-      title: "What moves the price of a laundry.",
+      title: "What moves the price of a laundry",
       // TODO(client): add a ballpark range for a laundry on its own.
       intro: "A laundry is a small room, so three choices make most of the difference to the price.",
       factors: [
@@ -285,7 +285,7 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
     },
     focus: {
       label: "Living through it",
-      title: "Where you'll live, and for how long.",
+      title: "Where you'll live, and for how long",
       intro:
         "The first question on a full renovation is usually whether you can stay in the house. At the first visit we'll tell you how long you'd be without a kitchen or bathroom, and whether staging the job helps.",
       image: { src: "/images/projects/footscray/facade.jpg", alt: "Restored weatherboard facade with picket fence, Footscray" },
@@ -298,7 +298,7 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
     },
     proof: {
       label: "Recent renovations",
-      title: "Whole homes we've renovated.",
+      title: "Whole homes we've renovated",
       items: [
         { image: { src: "/images/projects/footscray/living-wide.jpg", alt: "Open-plan living with herringbone floor and two sofas, Footscray" }, suburb: "Footscray", caption: "Five bedrooms, a pool and a studio", href: "/projects/footscray/" },
         { image: { src: "/images/projects/footscray/dining.jpg", alt: "Dining area with round timber table beside the kitchen, Footscray" }, suburb: "Footscray", caption: "Kitchen, dining and living, opened up", href: "/projects/footscray/" },
@@ -307,7 +307,7 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
     },
     cost: {
       label: "Price factors",
-      title: "What moves the price of a full renovation.",
+      title: "What moves the price of a full renovation",
       // TODO(client): add a ballpark range per square metre or per typical job.
       intro: "No two houses start in the same condition. Your fixed price is set at design, and these four things move it most.",
       factors: [
@@ -350,7 +350,7 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
     },
     focus: {
       label: "Before the first wall goes up",
-      title: "Most of an extension is decided on paper.",
+      title: "Most of an extension is decided on paper",
       intro:
         "Whether the house can carry a second storey, where the steel goes, what council will allow. We get it all drawn and engineered, and the permits lodged, before anyone picks up a shovel.",
       image: { src: "/images/projects/footscray/alfresco.jpg", alt: "Bifold doors opening from the extension onto an outdoor dining area, Footscray" },
@@ -363,7 +363,7 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
     },
     proof: {
       label: "Recent extensions",
-      title: "Extensions we've built.",
+      title: "Extensions we've built",
       // TODO(client): add photos of the Bundoora double-storey extension and any other completed extensions.
       items: [
         { image: { src: "/images/projects/footscray/pool-extension.jpg", alt: "Rear extension and plunge pool with potted olive trees, Footscray" }, suburb: "Footscray", caption: "Rear extension, pool and studio", href: "/projects/footscray/" },
@@ -373,7 +373,7 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
     },
     cost: {
       label: "Price factors",
-      title: "What moves the price of an extension.",
+      title: "What moves the price of an extension",
       // TODO(client): add ballpark ranges for ground-floor and second-storey extensions.
       intro: "Each extension is priced from its engineered drawings. These are what move that price.",
       factors: [
@@ -418,7 +418,7 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
     },
     focus: {
       label: "What changes, what stays",
-      title: "Council looks hardest at the front.",
+      title: "Council looks hardest at the front",
       intro:
         "A heritage overlay protects how the street looks. Out of sight at the back, council usually allows more change.",
       // Generated atmosphere image (not a Forefront project). TODO(client): replace with a real period-home detail photo.
@@ -432,14 +432,14 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
     },
     proof: {
       label: "Our clients",
-      title: "Fixing the basics first.",
+      title: "Fixing the basics first",
       // TODO(client): add photos of completed heritage and period-home projects. None are photographed yet.
       items: [],
       quotes: [quotes.cassandra],
     },
     cost: {
       label: "Price factors",
-      title: "What moves the price of a period home renovation.",
+      title: "What moves the price of a period home renovation",
       // TODO(client): add a ballpark range for a typical period home renovation.
       intro: "Old houses hide things. Here's what moves the price of yours.",
       factors: [

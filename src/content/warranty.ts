@@ -42,7 +42,7 @@ export const warrantyPage: WarrantyPage = {
   },
   intro: {
     label: "Why it matters",
-    title: "Builders do go broke halfway through a job.",
+    title: "Builders do go broke halfway through a job",
     text: "When it happens, the homeowner is left with a half-built house, a deposit already paid and nobody to finish the work. Domestic building insurance exists for exactly that, which is why Victoria makes it compulsory on any job over $16,000. Before you pay a deposit to anyone, ask to see their certificate of insurance.",
   },
   items: [
