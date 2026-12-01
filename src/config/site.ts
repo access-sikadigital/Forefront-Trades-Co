@@ -36,6 +36,8 @@ export const site = {
 export const tracking = {
   gtmId: "GTM-K7GQ66C",
   clarityId: "zk190kbau2",
+  /** Meta dataset "FOREFRONT TRADES CO.'s pixel" (business FOREFRONT TRADES CO., ad account FOR-01). Also on quote.forefronttrades.com.au via GHL. */
+  metaPixelId: "121763774212103",
   bingVerification: "7ABAAC2EA0E34A098438EAD1EE14CC8D",
 } as const;
 
