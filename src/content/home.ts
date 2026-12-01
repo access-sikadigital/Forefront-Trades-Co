@@ -115,7 +115,8 @@ export const services = [
     href: "/heritage-renovations/",
     summary: "Victorian and Edwardian homes under heritage overlays. We keep what council protects and rebuild what's failing behind it.",
     tags: ["Heritage overlays", "Victorian & Edwardian", "Restorations"],
-    image: { src: "/images/projects/footscray/facade.jpg", alt: "Restored weatherboard facade with picket fence" },
+    // Same image as the /heritage-renovations/ hero (generated streetscape, not a Forefront job: never caption it as one).
+    image: { src: "/images/generated/heritage-streetscape.jpg", alt: "Edwardian red-brick villas on a tree-lined Melbourne street" },
     tone: "deep",
   },
 ] as const;
