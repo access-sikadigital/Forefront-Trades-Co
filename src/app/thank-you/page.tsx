@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 const next = [
   { title: "We read your enquiry", text: "Your details and the job you described come straight to our team." },
   { title: "A free phone or video conversation", text: "About the project, the location, where you're up to and your priorities." },
-  { title: "In-depth consult, if you go ahead", text: "A consult at your home, from $250 + GST ($350 + GST for full homes and extensions), free in postcode 3012." },
+  { title: "Home consult, if you go ahead", text: "An inspection, advice and measurements at your home, from $250 + GST depending on distance. Free at our Maribyrnong office and showroom." },
 ];
 
 const reading = [
