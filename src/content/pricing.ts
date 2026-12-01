@@ -57,7 +57,7 @@ export const consult = {
   office: "A consult at our Maribyrnong office, with a walk-through of the showroom, is free.",
   fromEx: 250,
   tiers: [
-    { area: "Nearby suburbs", ex: 250 },
+    { area: "Close to our Maribyrnong showroom", ex: 250 },
     { area: "About 30 minutes away", ex: 350 },
     { area: "About an hour away (metro)", ex: 500 },
     { area: "Further out or rural", ex: 800 },
@@ -66,7 +66,7 @@ export const consult = {
   credit: "If you choose Forefront as your builder, the consult fee is credited against your total bill. Terms are confirmed before you book.",
   /** One line for anywhere the fee needs stating in full. */
   summary:
-    "A home consult costs $250 + GST for nearby suburbs, $350 + GST about 30 minutes away, $500 + GST about an hour away (metro) and $800 + GST further out or rural. It includes an inspection, advice and measurements, up to an hour. A consult at our Maribyrnong office and showroom is free.",
+    "A home consult costs $250 + GST close to our Maribyrnong showroom, $350 + GST about 30 minutes away, $500 + GST about an hour away (metro) and $800 + GST further out or rural. It includes an inspection, advice and measurements, up to an hour. A consult at our Maribyrnong office and showroom is free.",
 };
 
 /** What happens after someone enquires (shown beside every enquiry form). */
@@ -96,7 +96,7 @@ export const commonFaqs = [
   },
   {
     q: "Are there fees before the contract?",
-    a: "The first phone or video conversation is free. A home consult is priced by distance: $250 + GST for nearby suburbs, $350 + GST about 30 minutes away, $500 + GST about an hour away (metro) and $800 + GST further out or rural. A consult at our Maribyrnong office and showroom is free. A paid consult fee is credited against your total bill if you build with us, subject to terms. A contract-preparation fee, based on project value, is credited against the contract price.",
+    a: "The first phone or video conversation is free. A home consult is priced by distance: $250 + GST close to our Maribyrnong showroom, $350 + GST about 30 minutes away, $500 + GST about an hour away (metro) and $800 + GST further out or rural. A consult at our Maribyrnong office and showroom is free. A paid consult fee is credited against your total bill if you build with us, subject to terms. A contract-preparation fee, based on project value, is credited against the contract price.",
   },
   {
     q: "When do I choose fixtures and finishes?",
