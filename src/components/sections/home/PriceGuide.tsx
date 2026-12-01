@@ -9,7 +9,7 @@ export function PriceGuide() {
   return (
     <section className="relative bg-white py-section">
       <div className="container-x">
-        <SectionHeading label="Renovation guide" title="Starting prices at a glance." intro={priceCopy.qualifier} />
+        <SectionHeading label="Renovation guide" title="Starting prices at a glance" intro={priceCopy.qualifier} />
         <Reveal className="mt-10 lg:mt-14">
           <PriceTable rooms={["main", "ensuite", "powder", "kitchen", "laundry"]} caption="Starting prices by range, incl. GST" />
           <p className="mt-4 max-w-3xl text-sm leading-relaxed text-ink/65">

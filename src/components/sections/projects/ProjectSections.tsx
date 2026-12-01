@@ -91,7 +91,7 @@ export function BeforeAfterPairs({ pairs }: { pairs: NonNullable<Project["before
   return (
     <section className="relative bg-ink-950 py-section text-white">
       <div className="container-x">
-        <SectionHeading light label="Before & after" title="Mid-build, and finished." />
+        <SectionHeading light label="Before & after" title="Mid-build, and finished" />
         <div className="mt-12 space-y-10 lg:mt-16 lg:space-y-14">
           {pairs.map((pair) => (
             <Reveal key={pair.label} stagger={0.1} className="grid gap-4 sm:grid-cols-2 lg:gap-6">
@@ -123,7 +123,7 @@ export function ProjectGallery({ images, suburb }: { images: Project["gallery"];
   return (
     <section className="relative bg-cream-50 py-section">
       <div className="container-x">
-        <SectionHeading label="Gallery" title={`Around the ${suburb} job.`} />
+        <SectionHeading label="Gallery" title={`Around the ${suburb} job`} />
         <Reveal as="ul" stagger={0.05} className="mt-12 grid grid-cols-2 gap-3 lg:mt-16 lg:grid-cols-4 lg:gap-5">
           {images.map((img, i) => {
             const wide = i % 5 === 0;

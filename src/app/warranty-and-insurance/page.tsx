@@ -21,7 +21,7 @@ export default function WarrantyPage() {
     <>
       <PageHero hero={{ ...w.hero, title: [copy.h1], intro: copy.intro.join(" ") }} />
       <CopySections sections={copy.sections} />
-      <FaqSection faqs={copy.faqs} title="Questions about warranty and insurance." />
+      <FaqSection faqs={copy.faqs} title="Questions about warranty and insurance" />
       <FinalCta title={copy.cta?.title} text={copy.cta?.text} />
     </>
   );

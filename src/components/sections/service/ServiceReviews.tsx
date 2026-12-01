@@ -11,7 +11,7 @@ export function ServiceReviews() {
         <SectionHeading
           light
           label="Google reviews"
-          title="What our clients say."
+          title="What our clients say"
           action={
             <TextLink href="/reviews/" light>
               Read our Google reviews

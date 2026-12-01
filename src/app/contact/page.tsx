@@ -46,7 +46,7 @@ export default function ContactPage() {
       <section className="relative bg-white py-section">
         <div className="container-x grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-5">
-            <SectionHeading label="Get in touch" title="Three ways to reach us." className="lg:block" />
+            <SectionHeading label="Get in touch" title="Three ways to reach us" className="lg:block" />
             <Reveal as="ul" stagger={0.08} className="mt-10 space-y-3">
               {ways.map((w) => (
                 <li key={w.label}>

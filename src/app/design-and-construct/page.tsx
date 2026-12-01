@@ -32,7 +32,7 @@ export default function DesignAndConstructPage() {
       <PageHero hero={{ ...dc.hero, title: [copy.h1], intro: copy.intro.join(" ") }} />
       <CopySections sections={body} />
       <DcSteps />
-      <FaqSection faqs={faqs} title="Questions about design & construct." />
+      <FaqSection faqs={faqs} title="Questions about design & construct" />
       <FinalCta title={copy.cta?.title} text={copy.cta?.text} />
     </>
   );

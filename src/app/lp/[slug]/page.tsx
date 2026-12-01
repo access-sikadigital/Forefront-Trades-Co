@@ -100,7 +100,7 @@ export default async function LandingPage(props: Props) {
 
       <section className="relative bg-cream-50 py-section">
         <div className="container-x">
-          <SectionHeading label="Recent work" title="Real jobs, photographed after handover." />
+          <SectionHeading label="Recent work" title="Real jobs, photographed after handover" />
           <Reveal as="ul" stagger={0.08} className="mt-12 grid gap-4 sm:grid-cols-3 lg:mt-16 lg:gap-6">
             {lp.proof.map((pr) => (
               <li key={pr.image.src}>
@@ -129,7 +129,7 @@ export default async function LandingPage(props: Props) {
         </div>
       </section>
 
-      <FaqSection faqs={faqs} path={lp.servicePath} title="Before you book." />
+      <FaqSection faqs={faqs} path={lp.servicePath} title="Before you book" />
 
       <section className="relative bg-ink-950 py-section text-white">
         <div className="container-x grid gap-10 lg:grid-cols-12 lg:items-center lg:gap-12">

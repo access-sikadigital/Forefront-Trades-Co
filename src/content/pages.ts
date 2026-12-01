@@ -35,7 +35,7 @@ export const about = {
   } satisfies HeroData,
   story: {
     label: "Why we work this way",
-    title: "Renovations go wrong in two places: the price and the date.",
+    title: "Renovations go wrong in two places: the price and the date",
     text: [
       "One client came to us after years in court with their last builder. Most renovations go wrong more quietly: a price that grows once the walls are open, and a finish that slides a week at a time.",
       "So both go in the contract you sign: a fixed price for the agreed scope, and the completion date. Then we book every trade to that date ourselves.",
@@ -46,7 +46,7 @@ export const about = {
   },
   team: {
     label: "Who you'll deal with",
-    title: "Builders and designers on the same job.",
+    title: "Builders and designers on the same job",
     intro: "We run the build and every trade on it. You work through layouts and finishes with the interior design studios we partner with.",
     // TODO(client): add names and roles for each photo.
     people: [
@@ -79,12 +79,12 @@ export const designAndConstruct = {
   } satisfies HeroData,
   pillarsHeading: {
     label: "What's included",
-    title: "Four jobs, one contract.",
+    title: "Four jobs, one contract",
     intro: "On most renovations these jobs are split between separate firms, and you're the one in the middle.",
   },
   compare: {
     label: "Why it matters",
-    title: "Plans drawn with the build in mind.",
+    title: "Plans drawn with the build in mind",
     intro: "When one firm draws the plans and another builds them, you can pay for a full design before anyone tells you what it will cost to build.",
     columns: ["Separate designer and builder", "Design & construct with us"],
     rows: [
