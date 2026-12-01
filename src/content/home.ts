@@ -192,9 +192,9 @@ export const process = [
       { title: "Scheduling", text: "Materials pre-purchased, trades booked, and start and end dates allocated." },
       { title: "Site preparation", text: "Access, parking and protection agreed." },
     ],
-    // Owner's request (Tony), kept after review on 25 Nov.
-    image: { src: "/images/team/builders-van.jpg", alt: "Two of the Forefront team beside the company van", position: "50% 42%" },
-    caption: "Contract signed, trades booked: the team ready to start on site.",
+    // Client photo (Instagram post DZt2UxaEnpA), swapped in 1 Dec 2026.
+    image: { src: "/images/team/van-purple.jpg", alt: "Forefront Trades Co. van parked outside a job", position: "50% 56%" },
+    caption: "Contract signed, trades booked, ready to start on site.",
   },
   {
     step: "3",
