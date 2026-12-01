@@ -28,6 +28,13 @@ export function SmoothScroll({ children }: { children: ReactNode }) {
       easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
       smoothWheel: true,
       touchMultiplier: 1.5,
+      // Same-page links (e.g. the hero's "Explore our services" → #services) go
+      // through Lenis. Left to the browser, a click made while Lenis was still
+      // easing a scroll changed the URL but Lenis pulled the page back to where
+      // it was going, so the button looked dead on the first click (1 Dec 2026).
+      anchors: true,
+      // Links to another page cancel any scroll still easing out.
+      stopInertiaOnNavigate: true,
     });
 
     // Hold scroll while the first-visit preloader plays.
