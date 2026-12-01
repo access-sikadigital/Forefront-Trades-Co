@@ -49,6 +49,7 @@ export const imageManifest: Record<string, readonly [number, number]> = {
   "/images/projects/footscray/alfresco-lounge.jpg": [1600, 2400],
   "/images/projects/footscray/alfresco.jpg": [2400, 1600],
   "/images/projects/footscray/bathroom-2.jpg": [2400, 1600],
+  "/images/projects/footscray/bathroom-bath-double-vanity.jpg": [2400, 1600],
   "/images/projects/footscray/bathroom-bath.jpg": [2400, 1600],
   "/images/projects/footscray/bathroom-family.jpg": [2400, 1600],
   "/images/projects/footscray/bathroom-vanity.jpg": [2400, 1600],
