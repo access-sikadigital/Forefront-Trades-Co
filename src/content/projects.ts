@@ -252,7 +252,6 @@ export const projectList: Project[] = [
     ],
     story: [
       "Cassandra's period weatherboard needed more than new tiles. We renovated three bathrooms and the laundry, and replaced the drainage, in one job.",
-      "Her words: “We were just hoping for a safe and dry home and what we got was a really beautiful home that we're very proud of.”",
     ],
     highlights: ["Three bathrooms", "Laundry", "Drainage replaced", "Period weatherboard home", "One job, one contract"],
     gallery: [],
