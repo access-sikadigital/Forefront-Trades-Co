@@ -98,6 +98,7 @@ export const imageManifest: Record<string, readonly [number, number]> = {
   "/images/team/founders.jpg": [2400, 1388],
   "/images/team/interior-designer-kitchen.jpg": [1600, 1200],
   "/images/team/interior-designer-portrait.jpg": [1280, 1600],
+  "/images/team/van-purple.jpg": [519, 640],
   "/images/testimonial-brookfield-poster.jpg": [2400, 1350],
   "/images/testimonial-cassandra-poster.jpg": [358, 640],
   "/images/testimonial-gary-poster.jpg": [716, 1272],
