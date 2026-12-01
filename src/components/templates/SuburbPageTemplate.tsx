@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { PageClose } from "@/components/sections/shared/PageClose";
 import { Reveal } from "@/components/motion/Reveal";
 import { SplitLines } from "@/components/motion/SplitLines";
-import { FinalCta } from "@/components/sections/home/FinalCta";
 import { ServiceCost } from "@/components/sections/service/ServiceCost";
 import { ServiceFocus } from "@/components/sections/service/ServiceFocus";
-import { FaqSection } from "@/components/sections/shared/FaqSection";
 import { PageHero } from "@/components/sections/shared/PageHero";
 import { ArrowIcon } from "@/components/ui/Button";
 import { Eyebrow } from "@/components/ui/Eyebrow";
@@ -175,8 +174,7 @@ export function SuburbPageTemplate({ service, suburb }: { service: SuburbService
         </div>
       </section>
 
-      <FaqSection faqs={faqs} path={pillar.path} title={`Questions from ${name}`} />
-      <FinalCta title={copy?.cta?.title} text={copy?.cta?.text} />
+      <PageClose faqs={faqs} path={pillar.path} faqTitle={`Questions from ${name}`} ctaText={copy?.cta?.text} />
       {ref && (
         <script
           type="application/ld+json"

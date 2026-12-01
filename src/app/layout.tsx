@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
+import { StickyCall } from "@/components/layout/StickyCall";
 import { SmoothScroll } from "@/components/providers/SmoothScroll";
 import { Tracking, TrackingNoScript } from "@/components/providers/Tracking";
 import { InlineScript } from "@/components/ui/InlineScript";
@@ -56,6 +57,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <main id="main">{children}</main>
           <Footer />
         </SmoothScroll>
+        <StickyCall />
         <Tracking />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd()) }} />
       </body>

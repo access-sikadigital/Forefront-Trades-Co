@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
 import { CopySections } from "@/components/sections/shared/CopySections";
+import { PageClose } from "@/components/sections/shared/PageClose";
 import { copyFor } from "@/content/page-copy";
 import { withCopyMeta } from "@/lib/copy-meta";
-import { FinalCta } from "@/components/sections/home/FinalCta";
 import { DcSteps } from "@/components/sections/pages/DcSteps";
-import { FaqSection } from "@/components/sections/shared/FaqSection";
 import { PageHero } from "@/components/sections/shared/PageHero";
 import { designAndConstruct as dc } from "@/content/pages";
 import { commonFaqs } from "@/content/pricing";
@@ -32,8 +31,7 @@ export default function DesignAndConstructPage() {
       <PageHero hero={{ ...dc.hero, title: [copy.h1], intro: copy.intro.join(" ") }} />
       <CopySections sections={body} />
       <DcSteps />
-      <FaqSection faqs={faqs} title="Questions about design & construct" />
-      <FinalCta title={copy.cta?.title} text={copy.cta?.text} />
+      <PageClose faqs={faqs} faqTitle="Questions about design & construct" ctaText={copy.cta?.text} />
     </>
   );
 }

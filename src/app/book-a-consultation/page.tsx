@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { copyFor } from "@/content/page-copy";
 import { withCopyMeta } from "@/lib/copy-meta";
 import Link from "next/link";
+import { PageClose } from "@/components/sections/shared/PageClose";
 import { EnquiryForm } from "@/components/forms/EnquiryForm";
 import { Reveal } from "@/components/motion/Reveal";
 import { SplitLines } from "@/components/motion/SplitLines";
@@ -38,7 +39,7 @@ const quick = [
   ...copy.faqs.map((f) => ({ ...f, href: "/design-and-construct/", link: "How design & construct works" })),
   { q: "Is the consultation free?", a: "The first phone or video conversation is free, and so is a consult at our Maribyrnong office and showroom. A home consult is from $250 + GST depending on distance, and is credited against your total bill if you build with us.", href: "/faqs/", link: "More questions" },
   { q: "Do I need plans first?", a: "No. Plenty of people start with an idea. We handle design, drafting and permits.", href: "/design-and-construct/", link: "Design & construct" },
-  { q: "Do you build in my suburb?", a: "We build across 42 suburbs in Melbourne's inner west and north.", href: "/areas/", link: "Check your suburb" },
+  { q: "Do you build in my suburb?", a: "Most of our work is in Melbourne's inner west and north, and we take on projects across Victoria. Call us and we'll tell you straight away.", href: "/areas/", link: "See our areas" },
 ];
 
 /** Enquiry page: every "Book a free consultation" button on the site lands here. */
@@ -46,7 +47,7 @@ export default function BookPage() {
   return (
     <>
       {/* Hero: headline + the three steps */}
-      <section className="relative overflow-hidden bg-ink-950 text-white">
+      <section className="relative overflow-hidden bg-purple-950 text-white">
         <HeroBackdrop src="/images/projects/footscray/kitchen.jpg" />
         <div className="container-x relative pt-28 pb-14 sm:pt-32 lg:pt-36 lg:pb-20">
           <div className="lg:max-w-[60%]">
@@ -120,7 +121,7 @@ export default function BookPage() {
               <p className="mt-3 font-sans text-[0.9375rem] font-semibold text-ink/70">Pat Iliopoulos · Google review</p>
             </Reveal>
 
-            <Reveal className="flex flex-wrap items-center justify-between gap-4 rounded-[8px] bg-ink-950 p-6 text-white sm:p-7">
+            <Reveal className="flex flex-wrap items-center justify-between gap-4 rounded-[8px] bg-purple p-6 text-white sm:p-7">
               <div>
                 <p className="font-sans text-lg font-semibold">Rather talk it through?</p>
                 <p className="mt-0.5 font-sans text-[0.9375rem] text-white/65">Registered Builder {site.registeredBuilder}</p>
@@ -146,6 +147,7 @@ export default function BookPage() {
           </Reveal>
         </div>
       </section>
+      <PageClose showCta={false} />
     </>
   );
 }

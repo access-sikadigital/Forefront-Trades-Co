@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { CopySections } from "@/components/sections/shared/CopySections";
+import { PageClose } from "@/components/sections/shared/PageClose";
 import { copyFor } from "@/content/page-copy";
 import { withCopyMeta } from "@/lib/copy-meta";
 import { Areas } from "@/components/sections/home/Areas";
-import { FinalCta } from "@/components/sections/home/FinalCta";
 import { Guarantees } from "@/components/sections/home/Guarantees";
 import { Hero } from "@/components/sections/home/Hero";
 import { PriceGuide } from "@/components/sections/home/PriceGuide";
@@ -11,8 +11,6 @@ import { Process } from "@/components/sections/home/Process";
 import { CompletedProjects } from "@/components/sections/home/CompletedProjects";
 import { Services } from "@/components/sections/home/Services";
 import { Statement } from "@/components/sections/home/Statement";
-import { Testimonial } from "@/components/sections/home/Testimonial";
-import { FaqSection } from "@/components/sections/shared/FaqSection";
 import { commonFaqs } from "@/content/pricing";
 
 // Title and description from the client's copy set (content/page-copy.ts).
@@ -37,9 +35,7 @@ export default function HomePage() {
       <PriceGuide />
       <Areas />
       <Guarantees />
-      <Testimonial />
-      <FaqSection faqs={[...copy.faqs, ...commonFaqs]} title="Common questions" showServices={false} />
-      <FinalCta title={copy.cta?.title} text={copy.cta?.text} />
+      <PageClose faqs={[...copy.faqs, ...commonFaqs]} faqTitle="Common questions" showServices={false} ctaText={copy.cta?.text} />
     </>
   );
 }

@@ -1,12 +1,13 @@
 import { Reveal } from "@/components/motion/Reveal";
 import { SplitLines } from "@/components/motion/SplitLines";
+import { Photo } from "@/components/ui/Photo";
 import type { CopySection } from "@/content/page-copy";
 import { cn } from "@/lib/utils";
 
 type Block = { kind: "short"; sections: CopySection[] } | { kind: "full"; section: CopySection };
 
 /** Short sections (a paragraph or two, no sub-points) read better side by side than one band each. */
-const isShort = (s: CopySection) => !s.items.length && !s.steps.length && s.paras.join(" ").split(/\s+/).length <= 110;
+const isShort = (s: CopySection) => !s.image && !s.items.length && !s.steps.length && s.paras.join(" ").split(/\s+/).length <= 110;
 
 const wordCount = (s: CopySection) => s.paras.join(" ").split(/\s+/).filter(Boolean).length;
 
@@ -116,6 +117,11 @@ export function CopySections({ sections, startTone = "white" }: { sections: Copy
           <section key={s.title} className={cn("relative py-section", tone)}>
             <div className="container-x grid gap-8 lg:gap-12">
               <SectionHead s={s} />
+              {s.image && (
+                <Reveal className="relative aspect-[4/3] overflow-hidden rounded-[6px] sm:aspect-[16/9] lg:aspect-[21/9]">
+                  <Photo src={s.image.src} alt={s.image.alt} frame={16 / 9} vw={{ desktop: 92, mobile: 100 }} />
+                </Reveal>
+              )}
               {s.items.length > 0 && (
                 <Reveal as="ul" stagger={0.06} className={cn("grid gap-4 sm:grid-cols-2 lg:gap-6", s.items.length % 3 === 0 || s.items.length === 5 ? "lg:grid-cols-3" : "lg:grid-cols-2")}>
                   {s.items.map((it, n) => (

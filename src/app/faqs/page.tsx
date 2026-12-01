@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { CopySections } from "@/components/sections/shared/CopySections";
+import { PageClose } from "@/components/sections/shared/PageClose";
 import { copyFor } from "@/content/page-copy";
 import { withCopyMeta } from "@/lib/copy-meta";
 import Link from "next/link";
 import { Reveal } from "@/components/motion/Reveal";
-import { FinalCta } from "@/components/sections/home/FinalCta";
 import { PageHero } from "@/components/sections/shared/PageHero";
 import { ArrowIcon } from "@/components/ui/Button";
 import { designAndConstruct } from "@/content/pages";
@@ -96,7 +96,7 @@ export default function FaqsPage() {
         </div>
       </section>
 
-      <FinalCta title={copy.cta?.title} text={copy.cta?.text} />
+      <PageClose showFaqs={false} ctaText={copy.cta?.text} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
     </>
   );

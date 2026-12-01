@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
-import { FinalCta } from "@/components/sections/home/FinalCta";
-import { FaqSection } from "@/components/sections/shared/FaqSection";
+import { PageClose } from "@/components/sections/shared/PageClose";
 import { ServiceCost } from "@/components/sections/service/ServiceCost";
 import { ServiceExtras } from "@/components/sections/service/ServiceExtras";
 import { ServiceFocus } from "@/components/sections/service/ServiceFocus";
@@ -79,8 +78,7 @@ export function ServicePageView({ page, extras = [], suburbService }: { page: Se
       <ServicePricing path={page.path} />
       {!copy && <ServiceCost page={page} />}
       {suburbService && <SuburbLinks service={suburbService} />}
-      <FaqSection faqs={faqs} path={page.path} />
-      <FinalCta title={copy?.cta?.title} text={copy?.cta?.text} />
+      <PageClose faqs={faqs} path={page.path} ctaText={copy?.cta?.text} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd({ name: page.name, path: page.path, description: copy?.meta ?? page.meta.description, faqs })) }}

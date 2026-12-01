@@ -30,7 +30,7 @@ const reading = [
 export default function ThankYouPage() {
   return (
     <>
-      <section className="relative overflow-hidden bg-ink-950 text-white">
+      <section className="relative overflow-hidden bg-purple-950 text-white">
         <HeroBackdrop src="/images/projects/footscray/living-wide.jpg" quality={75} />
         <div className="container-x relative grid gap-12 pt-24 pb-16 sm:pt-28 lg:grid-cols-12 lg:gap-12 lg:pt-32 lg:pb-24">
           <div className="lg:col-span-6">

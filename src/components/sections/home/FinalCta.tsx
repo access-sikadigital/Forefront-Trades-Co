@@ -3,17 +3,16 @@ import { Reveal } from "@/components/motion/Reveal";
 import { SplitLines } from "@/components/motion/SplitLines";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { site } from "@/config/site";
-import { finalCta, offer } from "@/content/home";
+import { finalCta } from "@/content/home";
 import { nextSteps } from "@/content/pricing";
-
-const money = (n: number) => n.toLocaleString("en-AU");
 
 /**
  * Closing enquiry section from the owner's preview r5.2, on deep purple: heading
  * and call details beside the enquiry form, then what happens next (free first
  * call, then the paid in-depth consult if you go ahead) as a strip underneath.
  */
-export function FinalCta({ title, text }: { title?: string; text?: string } = {}) {
+// Client (1 Dec call): one headline on every page. Per-page titles are ignored on purpose.
+export function FinalCta({ text }: { title?: string; text?: string } = {}) {
   return (
     <section id="enquire" className="relative scroll-mt-24 overflow-hidden bg-purple-900 py-section text-white">
       <div className="container-x grid gap-12 lg:grid-cols-12 lg:items-center lg:gap-x-12 lg:gap-y-16">
@@ -22,7 +21,7 @@ export function FinalCta({ title, text }: { title?: string; text?: string } = {}
             <Eyebrow light>{finalCta.label}</Eyebrow>
           </Reveal>
           <SplitLines as="h2" className="mt-6 text-h2 text-white">
-            {title ?? finalCta.title.join(" ")}
+            {finalCta.title.join(" ")}
           </SplitLines>
           <Reveal className="mt-5">
             <p className="max-w-lg text-lead text-white/80">{text || finalCta.text}</p>
@@ -34,9 +33,6 @@ export function FinalCta({ title, text }: { title?: string; text?: string } = {}
               <a href={site.phone.href} className="font-semibold text-white underline underline-offset-4 hover:text-coral">
                 {site.phone.display}
               </a>
-            </p>
-            <p className="mt-6 max-w-md border-t border-white/15 pt-5 text-[0.95rem] leading-relaxed text-white/70">
-              Up to <span className="font-semibold text-white">${money(offer.amount)}</span> of interior design included on new design &amp; construct projects.
             </p>
           </Reveal>
         </div>

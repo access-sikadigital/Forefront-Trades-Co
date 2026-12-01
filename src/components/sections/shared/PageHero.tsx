@@ -24,7 +24,7 @@ export type HeroData = {
  */
 export function PageHero({ hero, children }: { hero: HeroData; children?: ReactNode }) {
   return (
-    <section className="relative overflow-hidden bg-ink-950 text-white">
+    <section className="relative overflow-hidden bg-purple-950 text-white">
       {hero.image && <HeroBackdrop src={hero.image.src} />}
 
       <div className="container-x relative pt-24 pb-14 sm:pt-28 sm:pb-16 lg:pt-32 lg:pb-28">

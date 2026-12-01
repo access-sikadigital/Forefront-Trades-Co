@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { copyFor } from "@/content/page-copy";
 import { withCopyMeta } from "@/lib/copy-meta";
 import Link from "next/link";
+import { PageClose } from "@/components/sections/shared/PageClose";
 import { Reveal } from "@/components/motion/Reveal";
 import { SplitLines } from "@/components/motion/SplitLines";
-import { SuburbChecker } from "@/components/sections/areas/SuburbChecker";
 import { HeroBackdrop } from "@/components/sections/shared/HeroBackdrop";
 import { ArrowIcon, Button, PhoneButton } from "@/components/ui/Button";
 import { Eyebrow } from "@/components/ui/Eyebrow";
@@ -32,7 +32,7 @@ const short: Record<string, string> = {
 export default function AreasPage() {
   return (
     <>
-      <section className="relative overflow-hidden bg-ink-950 text-white">
+      <section className="relative overflow-hidden bg-purple-950 text-white">
         {/* Generated atmosphere image of a period streetscape (not a Forefront project). */}
         <HeroBackdrop src="/images/generated/heritage-streetscape.jpg" />
         <div className="container-x relative grid gap-12 pt-28 pb-16 sm:pt-32 lg:grid-cols-12 lg:items-end lg:pt-36 lg:pb-24">
@@ -51,8 +51,14 @@ export default function AreasPage() {
               </p>
             </Reveal>
           </div>
-          <Reveal className="lg:col-span-5 lg:col-start-8">
-            <SuburbChecker />
+          <Reveal className="rounded-[6px] bg-white p-6 text-purple shadow-[0_30px_60px_-35px_rgb(29_7_40/0.6)] sm:p-8 lg:col-span-5 lg:col-start-8">
+            {/* Client (1 Dec call): no suburb checker. They take on work across Victoria, so don't turn people away. */}
+            <p className="font-display text-2xl leading-tight font-bold">Not sure if we cover your area?</p>
+            <p className="mt-3 text-base text-ink/70">These are the suburbs we build in most, but we take on projects across Victoria. Call us and we&rsquo;ll tell you straight away.</p>
+            <div className="mt-6 flex flex-wrap gap-3">
+              <PhoneButton variant="dark" />
+              <Button href="/book-a-consultation/" variant="outline">Book a consultation</Button>
+            </div>
           </Reveal>
         </div>
       </section>
@@ -114,6 +120,7 @@ export default function AreasPage() {
           </Reveal>
         </div>
       </section>
+      <PageClose />
     </>
   );
 }

@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
 import { CopySections } from "@/components/sections/shared/CopySections";
+import { PageClose } from "@/components/sections/shared/PageClose";
 import { copyFor } from "@/content/page-copy";
 import { withCopyMeta } from "@/lib/copy-meta";
-import { FinalCta } from "@/components/sections/home/FinalCta";
-import { Testimonial } from "@/components/sections/home/Testimonial";
 import { PageHero } from "@/components/sections/shared/PageHero";
 import { site } from "@/config/site";
 
@@ -32,8 +31,7 @@ export default function ReviewsPage() {
         }}
       />
       <CopySections sections={copy.sections} />
-      <Testimonial />
-      <FinalCta title={copy.cta?.title} text={copy.cta?.text} />
+      <PageClose faqs={copy.faqs} ctaText={copy.cta?.text} />
     </>
   );
 }
