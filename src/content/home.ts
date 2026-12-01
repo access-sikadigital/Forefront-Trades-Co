@@ -191,9 +191,12 @@ export const process = [
       { title: "Scheduling", text: "Materials pre-purchased, trades booked, and start and end dates allocated." },
       { title: "Site preparation", text: "Access, parking and protection agreed." },
     ],
-    // Owner's request (Tony), kept after review on 25 Nov.
-    image: { src: "/images/team/builders-van.jpg", alt: "Two of the Forefront team beside the company van", position: "50% 42%" },
-    caption: "Contract signed, trades booked: the team ready to start on site.",
+    // Van photo removed 1 Dec 2026 (client and Sika agreed). Interim: founder portrait.
+    // TODO(client): swap for the photo of the two owners and Danni outside a past project.
+    // Landscape, at least 1600x1200 (shown at 4:3), saved as /images/team/owners-danni-project.jpg,
+    // then update src/alt/caption here and run `npm run images:manifest`.
+    image: { src: "/images/team/founder.jpg", alt: "Forefront Trades Co. founder" },
+    caption: "Contract signed, trades booked, ready to start on site.",
   },
   {
     step: "3",
