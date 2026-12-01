@@ -79,7 +79,7 @@ export const services = [
     href: "/bathroom-renovations/",
     summary: serviceBlurb("Bathroom renovations") ?? "Ensuites, main bathrooms and powder rooms. In West Footscray we redid three bathrooms, the laundry and the drainage in one job.",
     tags: ["Ensuites", "Freestanding baths", "Waterproofing"],
-    image: { src: "/images/projects/footscray/bathroom-vanity.jpg", alt: "Bathroom vanity with brushed brass tapware" },
+    image: { src: "/images/projects/footscray/bathroom-bath-double-vanity.jpg", alt: "Bathroom with freestanding bath, double vanity and brushed brass tapware, Footscray" },
     tone: "cream",
   },
   {
