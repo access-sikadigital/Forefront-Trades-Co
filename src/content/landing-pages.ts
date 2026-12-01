@@ -62,7 +62,7 @@ export const landingPages: Record<LandingSlug, LandingPage> = {
     form: {
       title: "Book a free extension consultation",
       intro:
-        "Tell us what you need more room for. The first phone or video conversation is free, and we'll talk through whether going up or out makes more sense. If you go ahead, the in-depth home consult is from $350 + GST (free in postcode 3012).",
+        "Tell us what you need more room for. The first phone or video conversation is free, and we'll talk through whether going up or out makes more sense. If you go ahead, a home consult is from $250 + GST depending on distance, or free at our Maribyrnong showroom.",
     },
     benefits: [
       {
@@ -141,7 +141,7 @@ export const landingPages: Record<LandingSlug, LandingPage> = {
     form: {
       title: "Book a free bathroom consultation",
       intro:
-        "Tell us which bathroom and what's wrong with it. The first phone or video conversation is free. If you go ahead, the in-depth home consult is from $250 + GST (free in postcode 3012).",
+        "Tell us which bathroom and what's wrong with it. The first phone or video conversation is free. If you go ahead, a home consult is from $250 + GST depending on distance, or free at our Maribyrnong showroom.",
     },
     benefits: [
       {
@@ -224,7 +224,7 @@ export const landingPages: Record<LandingSlug, LandingPage> = {
     form: {
       title: "Book a free kitchen consultation",
       intro:
-        "Tell us what isn't working in your kitchen now. The first phone or video conversation is free, and we'll talk layout and budget. If you go ahead, the in-depth home consult is from $250 + GST (free in postcode 3012).",
+        "Tell us what isn't working in your kitchen now. The first phone or video conversation is free, and we'll talk layout and budget. If you go ahead, a home consult is from $250 + GST depending on distance, or free at our Maribyrnong showroom.",
     },
     benefits: [
       // TODO(client): confirm the interior design offer (Open Question #5) before launch.
@@ -301,7 +301,7 @@ export const landingPages: Record<LandingSlug, LandingPage> = {
     form: {
       title: "Book a free laundry consultation",
       intro:
-        "Tell us what the laundry has to hold. The first phone or video conversation is free, and we'll talk through layout and budget with you. If you go ahead, the in-depth home consult is from $250 + GST (free in postcode 3012).",
+        "Tell us what the laundry has to hold. The first phone or video conversation is free, and we'll talk through layout and budget with you. If you go ahead, a home consult is from $250 + GST depending on distance, or free at our Maribyrnong showroom.",
     },
     benefits: [
       {
@@ -380,7 +380,7 @@ export const landingPages: Record<LandingSlug, LandingPage> = {
     form: {
       title: "Book a free whole-house consultation",
       intro:
-        "Tell us about the house and what you'd change. The first phone or video conversation is free, and if the plans and the budget don't match, we'll say so. If you go ahead, the in-depth home consult is from $350 + GST (free in postcode 3012).",
+        "Tell us about the house and what you'd change. The first phone or video conversation is free, and if the plans and the budget don't match, we'll say so. If you go ahead, a home consult is from $250 + GST depending on distance, or free at our Maribyrnong showroom.",
     },
     benefits: [
       {

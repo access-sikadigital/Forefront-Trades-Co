@@ -2,8 +2,7 @@
  * Starting prices, consult fees, the enquiry steps and the shared FAQ.
  *
  * Source: the owner's private preview r5.2 (Oct 2026) — PRICE_EX, RANGES, FEES and
- * FAQ in that prototype, including the owner changes of 11 Oct (one consult fee
- * description for every service; $350 + GST for full homes and extensions).
+ * FAQ in that prototype. Consult fees replaced 30 Nov 2026 (owner: distance-based only).
  * Prices are stored before GST; incl. GST is calculated at 10%.
  */
 
@@ -47,16 +46,27 @@ export const consultPriced = {
   heritage: "Heritage restoration is priced after a consultation, once we know what needs retaining, repairing and approving.",
 } as const;
 
-/** In-depth home consult. The first phone or video conversation is always free. */
+/**
+ * Home consult. Priced by distance only, never by job size (owner, 30 Nov 2026).
+ * Every home consult covers an inspection, advice and measurements, up to an hour.
+ * Free: the first phone or video conversation, and a consult at the Maribyrnong
+ * office with a walk-through of the showroom. Home visits are always charged.
+ */
 export const consult = {
   firstCall: "Initial phone or video conversations are free.",
-  standardEx: 250,
-  largeEx: 350, // full homes and extensions (owner change, 11 Oct)
-  terms: "Subject to distance and scope of works.",
-  local: "Free in-depth consults for local homes in postcode 3012.",
+  office: "A consult at our Maribyrnong office, with a walk-through of the showroom, is free.",
+  fromEx: 250,
+  tiers: [
+    { area: "Close to our Maribyrnong showroom", ex: 250 },
+    { area: "About 30 minutes away", ex: 350 },
+    { area: "About an hour away (metro)", ex: 500 },
+    { area: "Further out or rural", ex: 800 },
+  ],
+  covers: "Every home consult includes an inspection, advice and measurements, and runs up to an hour.",
   credit: "If you choose Forefront as your builder, the consult fee is credited against your total bill. Terms are confirmed before you book.",
   /** One line for anywhere the fee needs stating in full. */
-  summary: "An in-depth home consult is from $250 + GST ($350 + GST for full homes and extensions), subject to distance and scope, and free for local homes in postcode 3012.",
+  summary:
+    "A home consult costs $250 + GST close to our Maribyrnong showroom, $350 + GST about 30 minutes away, $500 + GST about an hour away (metro) and $800 + GST further out or rural. It includes an inspection, advice and measurements, up to an hour. A consult at our Maribyrnong office and showroom is free.",
 };
 
 /** What happens after someone enquires (shown beside every enquiry form). */
@@ -64,8 +74,8 @@ export const nextSteps = [
   { title: "A free phone or video conversation", text: "About the project, the location, where you’re up to and your priorities." },
   { title: "Builder review", text: "The builder reviews the scope and preliminary estimate before talking it through with you." },
   {
-    title: "In-depth consult, if you go ahead",
-    text: "A consult at your home, from $250 + GST, or $350 + GST for full homes and extensions (subject to distance and scope; free in postcode 3012). If you choose Forefront as your builder, a paid fee is credited against your total bill.",
+    title: "Home consult, if you go ahead",
+    text: "An inspection, advice and measurements at your home, up to an hour. From $250 + GST, depending on distance, or free at our Maribyrnong office and showroom. If you choose Forefront as your builder, a paid fee is credited against your total bill.",
   },
   { title: "Design, documents and contract", text: "Before anything is built." },
 ];
@@ -86,7 +96,7 @@ export const commonFaqs = [
   },
   {
     q: "Are there fees before the contract?",
-    a: "The first phone or video conversation is free. The in-depth home consult is from $250 + GST ($275 incl. GST), or from $350 + GST ($385 incl. GST) for full homes and extensions, subject to distance and scope of works, and free for local homes in postcode 3012. A paid consult fee is credited against your total bill if you build with us, subject to terms. A contract-preparation fee, based on project value, is credited against the contract price.",
+    a: "The first phone or video conversation is free. A home consult is priced by distance: $250 + GST close to our Maribyrnong showroom, $350 + GST about 30 minutes away, $500 + GST about an hour away (metro) and $800 + GST further out or rural. A consult at our Maribyrnong office and showroom is free. A paid consult fee is credited against your total bill if you build with us, subject to terms. A contract-preparation fee, based on project value, is credited against the contract price.",
   },
   {
     q: "When do I choose fixtures and finishes?",
@@ -105,7 +115,7 @@ export const commonFaqs = [
 /** Design & Construct: the eight steps, with the two checkpoints before building. */
 export const dcSteps = [
   { phase: "Design", title: "Enquiry and builder review", text: "A free conversation, then the builder reviews the scope and preliminary estimate." },
-  { phase: "Design", title: "In-depth consult", text: "A consult at your home once you decide to proceed; free in postcode 3012." },
+  { phase: "Design", title: "Home consult", text: "Inspection, advice and measurements at your home once you decide to proceed, or a free consult at our showroom." },
   { phase: "Design", title: "Interior design", text: "Brief and concept, then fixtures, fittings and theme, then 3D." },
   { phase: "Design", title: "Drafting and final estimate", text: "Architectural drafting and documentation, then the final estimate." },
   { phase: "Design", title: "Contract preparation", text: "Scope, drawings, selections and price in one package you review before signing.", checkpoint: true },

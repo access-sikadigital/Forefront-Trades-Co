@@ -20,19 +20,26 @@ function pricingFor(path: string): Pricing | null {
 
 const cta = "/book-a-consultation/";
 
-function ConsultFee({ large }: { large: boolean }) {
-  const ex = large ? consult.largeEx : consult.standardEx;
+function ConsultFee() {
   return (
     <div className="min-w-0 rounded-[6px] bg-white p-6 ring-1 ring-purple/8 sm:p-7">
-      <p className="label !text-[0.66rem] !tracking-[0.14em] text-purple/60">In-depth home consult</p>
+      <p className="label !text-[0.66rem] !tracking-[0.14em] text-purple/60">Home consult</p>
       <p className="mt-3 font-display text-2xl leading-tight font-bold text-purple">
-        From {money(ex)} + GST <span className="text-base font-semibold text-ink/60">({money(inclGst(ex))} incl. GST)</span>
+        From {money(consult.fromEx)} + GST <span className="text-base font-semibold text-ink/60">({money(inclGst(consult.fromEx))} incl. GST)</span>
       </p>
+      <dl className="mt-4 divide-y divide-purple/8 text-base text-ink/75">
+        {consult.tiers.map((t) => (
+          <div key={t.area} className="flex items-baseline justify-between gap-4 py-1.5">
+            <dt>{t.area}</dt>
+            <dd className="shrink-0 font-semibold text-ink">{money(t.ex)} + GST</dd>
+          </div>
+        ))}
+      </dl>
       <ul className="mt-4 space-y-2 text-base leading-relaxed text-ink/75">
-        <li>{consult.terms}</li>
-        <li>{consult.local}</li>
+        <li>{consult.covers}</li>
         <li>{consult.credit}</li>
         <li className="font-medium text-ink">{consult.firstCall}</li>
+        <li className="font-medium text-ink">{consult.office}</li>
       </ul>
     </div>
   );
@@ -59,7 +66,7 @@ export function ServicePricing({ path }: { path: string }) {
                 <Button href={cta}>Book a consultation</Button>
               </div>
             </div>
-            <ConsultFee large={pricing.basis !== "heritage"} />
+            <ConsultFee />
           </Reveal>
         </div>
       </section>
@@ -107,7 +114,7 @@ export function ServicePricing({ path }: { path: string }) {
         )}
 
         <Reveal stagger={0.08} className="mt-10 grid gap-4 lg:grid-cols-2 lg:gap-6">
-          <ConsultFee large={false} />
+          <ConsultFee />
           <div className="flex min-w-0 flex-col rounded-[6px] bg-white p-6 ring-1 ring-purple/8 sm:p-7">
             <p className="label !text-[0.66rem] !tracking-[0.14em] text-purple/60">More than one space</p>
             <p className="mt-3 flex-1 text-base leading-relaxed text-ink/75">{priceCopy.package}</p>

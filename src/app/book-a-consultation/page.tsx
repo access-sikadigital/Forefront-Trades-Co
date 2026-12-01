@@ -26,7 +26,7 @@ const copy = copyFor("/book-a-consultation/")!;
 // What happens after an enquiry: owner preview r5.2 (content/pricing.ts).
 const steps = nextSteps;
 
-// What the in-depth home consult covers (from the site's own copy); its fee is stated under the list.
+// What the home consult covers (from the site's own copy); its fee is stated under the list.
 const atVisit = [
   "We walk the house with you and look at what you want to change",
   "An honest talk about budget and timing, including when the numbers don't stack up",
@@ -36,7 +36,7 @@ const atVisit = [
 
 const quick = [
   ...copy.faqs.map((f) => ({ ...f, href: "/design-and-construct/", link: "How design & construct works" })),
-  { q: "Is the consultation free?", a: "The first phone or video conversation is free. The in-depth home consult is from $250 + GST ($350 + GST for full homes and extensions), free in postcode 3012, and credited against your total bill if you build with us.", href: "/faqs/", link: "More questions" },
+  { q: "Is the consultation free?", a: "The first phone or video conversation is free, and so is a consult at our Maribyrnong office and showroom. A home consult is from $250 + GST depending on distance, and is credited against your total bill if you build with us.", href: "/faqs/", link: "More questions" },
   { q: "Do I need plans first?", a: "No. Plenty of people start with an idea. We handle design, drafting and permits.", href: "/design-and-construct/", link: "Design & construct" },
   { q: "Do you build in my suburb?", a: "We build across 42 suburbs in Melbourne's inner west and north.", href: "/areas/", link: "Check your suburb" },
 ];
@@ -95,7 +95,7 @@ export default function BookPage() {
                 <div className="absolute inset-0 bg-linear-to-t from-purple via-purple/10 to-transparent" />
               </div>
               <div className="px-6 pb-7 sm:px-8">
-                <p className="font-display text-2xl leading-tight font-bold">At your in-depth home consult</p>
+                <p className="font-display text-2xl leading-tight font-bold">At your home consult</p>
                 <ul className="mt-5 space-y-3.5">
                   {atVisit.map((item) => (
                     <li key={item} className="flex items-start gap-3 font-sans text-[1.0625rem] leading-snug text-white/90">
