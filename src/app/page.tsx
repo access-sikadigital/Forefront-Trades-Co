@@ -5,6 +5,7 @@ import { copyFor } from "@/content/page-copy";
 import { withCopyMeta } from "@/lib/copy-meta";
 import { Areas } from "@/components/sections/home/Areas";
 import { Guarantees } from "@/components/sections/home/Guarantees";
+import { InstagramGrid } from "@/components/sections/home/InstagramGrid";
 import { Hero } from "@/components/sections/home/Hero";
 import { PriceGuide } from "@/components/sections/home/PriceGuide";
 import { Process } from "@/components/sections/home/Process";
@@ -35,6 +36,7 @@ export default function HomePage() {
       <PriceGuide />
       <Areas />
       <Guarantees />
+      <InstagramGrid />
       <PageClose faqs={[...copy.faqs, ...commonFaqs]} faqTitle="Common questions" showServices={false} ctaText={copy.cta?.text} />
     </>
   );
