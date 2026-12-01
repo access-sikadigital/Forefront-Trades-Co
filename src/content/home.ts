@@ -244,7 +244,6 @@ export const guarantees = [
   // TODO(client): state what each warranty covers (e.g. structural and workmanship defects).
   { icon: "license", title: "7-year construction warranty", text: "Seven years on the construction work, from a Registered Builder." },
   { icon: "handyman", title: "3-year maintenance warranty", text: "Three years of maintenance cover once the job is handed over." },
-  { icon: "gavel", title: "If a builder goes under", text: "Eligible jobs over $20,000 contracted from 1 July 2026 are covered by Victoria's Home Warranty scheme (domestic building insurance before that), which can help if work is left incomplete or defective. Registered Builder CDBU76389." },
 ];
 
 export const offer = {

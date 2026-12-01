@@ -10,13 +10,12 @@ import { guarantees, guaranteesHeading } from "@/content/home";
 import { gsap, useGSAP, MOTION } from "@/lib/gsap";
 import { cn, prefersReducedMotion } from "@/lib/utils";
 
-const [fixedPrice, onTime, construction, maintenance, insurance] = guarantees;
+const [fixedPrice, onTime, construction, maintenance] = guarantees;
 
 /**
  * Guarantees as a bento: the two contract promises (fixed price, finish date)
  * share a large photo card with client proof; the two warranties get giant
- * count-up numerals in brand colours; builder-collapse protection runs as a
- * wide strip. Cards open upward in sequence; ticks draw; numbers count.
+ * count-up numerals in brand colours. Cards open upward in sequence; ticks draw; numbers count.
  */
 export function Guarantees() {
   const root = useRef<HTMLElement>(null);
@@ -83,22 +82,6 @@ export function Guarantees() {
           <WarrantyTile g={construction} value={7} tone="orange" />
           <WarrantyTile g={maintenance} value={3} tone="purple" />
 
-          {/* D — builder-collapse protection */}
-          <article
-            data-tile
-            className="relative grid items-center gap-6 overflow-hidden rounded-[6px] bg-cream-50 p-6 text-purple ring-1 ring-purple/10 sm:p-9 md:col-span-2 md:grid-cols-[auto_1fr_auto] md:gap-10 lg:col-span-12 lg:px-11"
-          >
-            <p className="font-display text-[clamp(3.5rem,2.4rem+3vw,5.5rem)] leading-none font-bold tracking-[-0.05em] text-orange tabular">
-              $<Counter value={20} />k<span className="text-purple">+</span>
-            </p>
-            <div>
-              <h3 className="font-display text-[clamp(1.5rem,1.2rem+1vw,2.1rem)] leading-none font-bold tracking-[-0.02em]">{insurance.title}</h3>
-              <p className="mt-3 max-w-2xl text-lg leading-snug text-ink/75">{insurance.text}</p>
-            </div>
-            <span className="flex size-16 items-center justify-center rounded-full bg-purple text-white">
-              <Icon name={insurance.icon as BrandIcon} className="size-8" />
-            </span>
-          </article>
         </div>
       </div>
     </section>
