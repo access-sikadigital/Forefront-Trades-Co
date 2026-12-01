@@ -1,11 +1,13 @@
 import Script from "next/script";
 import { tracking } from "@/config/site";
+import { MetaPageViews } from "./MetaPageViews";
 
 /**
- * Google Tag Manager and Microsoft Clarity, loaded after hydration.
+ * Google Tag Manager, Microsoft Clarity and the Meta Pixel, loaded after hydration.
  * GTM container GTM-K7GQ66C ("FOR-01 - Forefront Trades Co.", access@sikadigital.com) holds
  * GA4 (G-75M832GWDL), Google Ads conversions and call tracking. The site pushes a
  * `generate_lead` dataLayer event on a successful enquiry (see lib/analytics.ts).
+ * The Meta Pixel sends PageView on every route and Lead on a successful enquiry.
  */
 export function Tracking() {
   return (
@@ -16,15 +18,21 @@ export function Tracking() {
       <Script id="clarity" strategy="afterInteractive">
         {`(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","${tracking.clarityId}");`}
       </Script>
+      <Script id="meta-pixel" strategy="afterInteractive">
+        {`!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','${tracking.metaPixelId}');fbq('track','PageView');`}
+      </Script>
+      <MetaPageViews />
     </>
   );
 }
 
-/** GTM fallback for visitors without JavaScript. Place first inside <body>. */
+/** GTM and Meta Pixel fallbacks for visitors without JavaScript. Place first inside <body>. */
 export function TrackingNoScript() {
   return (
     <noscript>
       <iframe src={`https://www.googletagmanager.com/ns.html?id=${tracking.gtmId}`} height="0" width="0" style={{ display: "none", visibility: "hidden" }} />
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img height="1" width="1" style={{ display: "none" }} alt="" src={`https://www.facebook.com/tr?id=${tracking.metaPixelId}&ev=PageView&noscript=1`} />
     </noscript>
   );
 }

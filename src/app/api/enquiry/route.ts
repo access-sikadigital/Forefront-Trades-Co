@@ -32,7 +32,7 @@ type Enquiry = {
   plans?: string;
   range?: string;
   message?: string;
-  source?: { page?: string; utm?: Record<string, string> };
+  source?: { page?: string; utm?: Record<string, string>; eventId?: string };
 };
 
 const clean = (v: unknown, max = 500) => (typeof v === "string" ? v.trim().slice(0, max) : "");
