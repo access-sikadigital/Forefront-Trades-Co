@@ -166,3 +166,12 @@ html.lenis body {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* iOS Safari draws a large native play button over a background video when it
+   blocks autoplay (Low Power Mode, data saving). Hide it so the poster shows
+   cleanly instead. */
+video[data-film]::-webkit-media-controls-start-playback-button,
+video[data-film]::-webkit-media-controls {
+  display: none !important;
+  -webkit-appearance: none;
+}

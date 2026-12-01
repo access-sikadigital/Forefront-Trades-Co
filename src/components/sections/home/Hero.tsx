@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/Button";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { hero } from "@/content/home";
@@ -84,6 +84,21 @@ export function Hero() {
     },
     { scope: root },
   );
+
+  // iOS Safari blocks autoplay in Low Power Mode (and when data saving is on).
+  // Keep the pause/play button honest, so it offers "play" when the film didn't start.
+  useEffect(() => {
+    const v = video.current;
+    if (!v || prefersReducedMotion()) return;
+    const sync = () => setPlaying(!v.paused);
+    v.addEventListener("play", sync);
+    v.addEventListener("pause", sync);
+    v.play().catch(() => setPlaying(false));
+    return () => {
+      v.removeEventListener("play", sync);
+      v.removeEventListener("pause", sync);
+    };
+  }, []);
 
   const toggle = () => {
     const v = video.current;
