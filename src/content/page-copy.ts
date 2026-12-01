@@ -14,6 +14,8 @@ export type CopySection = {
   paras: string[];
   items: CopyItem[];
   steps: string[];
+  /** Optional photo shown under the section (client asks, e.g. the Footscray kitchen). */
+  image?: { src: string; alt: string };
 };
 export type PageCopy = {
   seoTitle: string;
@@ -4156,6 +4158,7 @@ export const pageCopy: Record<string, PageCopy> = {
         ],
         items: [],
         steps: [],
+        image: { src: "/images/projects/footscray/kitchen.jpg", alt: "White island kitchen opening onto the dining area with herringbone timber floor, Footscray" },
       },
     ],
     faqs: [

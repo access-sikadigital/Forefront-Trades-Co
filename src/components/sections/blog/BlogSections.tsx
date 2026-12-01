@@ -68,7 +68,7 @@ export function BlogList({ posts }: { posts: Post[] }) {
 /** Blog post header on charcoal: category, the title as the page H1, excerpt. */
 export function PostHeader({ post }: { post: Post }) {
   return (
-    <section className="relative overflow-hidden bg-ink-950 text-white">
+    <section className="relative overflow-hidden bg-purple-950 text-white">
       {post.image && <HeroBackdrop src={post.image.src} />}
       <div className="container-x relative pt-28 pb-14 sm:pt-32 lg:pt-36 lg:pb-24">
         <div className="lg:max-w-[60%]">

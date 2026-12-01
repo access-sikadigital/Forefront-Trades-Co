@@ -270,16 +270,16 @@ export const testimonial = {
   intro: "Filmed in their finished homes. Press play.",
   link: { label: "Read our Google reviews", href: "/reviews/" },
   // Quotes are verbatim lines from each client's own video.
-  // Order set by the client: Nicole first.
+  // Order set by the client (1 Dec call): Cassandra, Sabana & Oam, Gary, Nicole.
   videos: [
     {
-      src: "/videos/testimonial-brookfield.mp4",
-      preview: "/videos/preview-brookfield.mp4",
-      poster: "/images/testimonial-nicole-poster.jpg",
-      duration: "0:58",
-      name: "Nicole Brown",
-      project: "Laundry & kitchen · Brookfield",
-      quote: "The project was completed on time and really quickly.",
+      src: "/videos/testimonial-cassandra.mp4",
+      preview: "/videos/preview-cassandra.mp4",
+      poster: "/images/testimonial-cassandra-poster.jpg",
+      duration: "1:31",
+      name: "Cassandra Fraser",
+      project: "Bathrooms, laundry & drainage · West Footscray",
+      quote: "They took an absolute disaster and turned it into something really beautiful.",
     },
     {
       src: "/videos/testimonial-sabana-oam.mp4",
@@ -300,13 +300,13 @@ export const testimonial = {
       quote: "They delivered what they said they were going to deliver.",
     },
     {
-      src: "/videos/testimonial-cassandra.mp4",
-      preview: "/videos/preview-cassandra.mp4",
-      poster: "/images/testimonial-cassandra-poster.jpg",
-      duration: "1:31",
-      name: "Cassandra Fraser",
-      project: "Bathrooms, laundry & drainage · West Footscray",
-      quote: "They took an absolute disaster and turned it into something really beautiful.",
+      src: "/videos/testimonial-brookfield.mp4",
+      preview: "/videos/preview-brookfield.mp4",
+      poster: "/images/testimonial-nicole-poster.jpg",
+      duration: "0:58",
+      name: "Nicole Brown",
+      project: "Laundry & kitchen · Brookfield",
+      quote: "The project was completed on time and really quickly.",
     },
   ],
 };
@@ -315,12 +315,12 @@ export const areas = {
   label: "Where we build",
   title: homeSection("Built for Melbourne homes").title,
   text: homeSection("Built for Melbourne homes").paras.join(" ").replace(" Visit our Areas We Service page for the full suburb list.", ""),
-  link: { label: "Check your suburb", href: "/areas/" },
+  link: { label: "See our areas", href: "/areas/" },
 };
 
 export const finalCta = {
   label: "Enquire",
-  title: ["Tell us about", "your project."],
+  title: ["Ready to start", "your renovation?"],
   // Steps and fees from the owner's preview r5.2 (content/pricing.ts).
   text: "A short form to start. Here's what happens next.",
   primaryCta: { label: "Book a free consultation", href: "/book-a-consultation/" },

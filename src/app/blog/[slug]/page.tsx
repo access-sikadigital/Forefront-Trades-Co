@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { PageClose } from "@/components/sections/shared/PageClose";
 import { PostBody, PostHeader } from "@/components/sections/blog/BlogSections";
-import { FinalCta } from "@/components/sections/home/FinalCta";
 import { site } from "@/config/site";
 import { postBySlug, posts } from "@/content/blog";
 
@@ -40,7 +40,7 @@ export default async function PostPage(props: PageProps<"/blog/[slug]">) {
     <>
       <PostHeader post={post} />
       <PostBody post={post} />
-      <FinalCta />
+      <PageClose />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
     </>
   );

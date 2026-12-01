@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { CopySections } from "@/components/sections/shared/CopySections";
+import { PageClose } from "@/components/sections/shared/PageClose";
 import { copyFor } from "@/content/page-copy";
 import { withCopyMeta } from "@/lib/copy-meta";
 import { notFound } from "next/navigation";
-import { FinalCta } from "@/components/sections/home/FinalCta";
 import { BeforeAfterPairs, ProjectGallery, ProjectStory, ProjectVideo, RelatedServices } from "@/components/sections/projects/ProjectSections";
 import { PageHero } from "@/components/sections/shared/PageHero";
 import { projectBySlug, publicProjects } from "@/content/projects";
@@ -45,7 +45,7 @@ export default async function ProjectPage(props: PageProps<"/projects/[slug]">) 
       {pr.beforeAfter && <BeforeAfterPairs pairs={pr.beforeAfter} />}
       {pr.gallery.length > 0 && <ProjectGallery images={pr.gallery} suburb={pr.suburb} />}
       <RelatedServices hrefs={pr.services} />
-      <FinalCta title={copy?.cta?.title} text={copy?.cta?.text} />
+      <PageClose faqs={copy?.faqs} ctaText={copy?.cta?.text} />
     </>
   );
 }

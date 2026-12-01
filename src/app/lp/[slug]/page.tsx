@@ -7,6 +7,7 @@ import { withCopyMeta } from "@/lib/copy-meta";
 import { EnquiryForm } from "@/components/forms/EnquiryForm";
 import { Reveal } from "@/components/motion/Reveal";
 import { SplitLines } from "@/components/motion/SplitLines";
+import { Testimonial } from "@/components/sections/home/Testimonial";
 import { FaqSection } from "@/components/sections/shared/FaqSection";
 import { ArrowIcon } from "@/components/ui/Button";
 import { Eyebrow } from "@/components/ui/Eyebrow";
@@ -42,7 +43,7 @@ export default async function LandingPage(props: Props) {
   const faqs = copy ? [...copy.faqs, ...lp.faqs.filter((f) => !copy.faqs.some((c) => c.q === f.q))] : lp.faqs;
   return (
     <>
-      <section className="relative overflow-hidden bg-ink-950 text-white">
+      <section className="relative overflow-hidden bg-purple-950 text-white">
         {hero.image && <HeroBackdrop src={hero.image.src} />}
         <div className="container-x relative grid gap-12 pt-24 pb-16 sm:pt-28 lg:grid-cols-12 lg:items-start lg:gap-12 lg:pt-32 lg:pb-24">
           <div className="lg:col-span-6">
@@ -129,13 +130,14 @@ export default async function LandingPage(props: Props) {
         </div>
       </section>
 
+      <Testimonial />
       <FaqSection faqs={faqs} path={lp.servicePath} title="Before you book" />
 
-      <section className="relative bg-ink-950 py-section text-white">
+      <section className="relative bg-purple py-section text-white">
         <div className="container-x grid gap-10 lg:grid-cols-12 lg:items-center lg:gap-12">
           <div className="lg:col-span-5">
             <SplitLines as="h2" className="text-h2 text-white">
-              {copy?.cta?.title ?? lp.form.title}
+              Ready to start your renovation?
             </SplitLines>
             <Reveal className="mt-5">
               <p className="text-lead text-white/75">{lp.form.intro}</p>

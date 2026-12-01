@@ -8,7 +8,7 @@ import { areas } from "@/content/home";
 /**
  * Service area, placed high on the page (it's one of the first questions people
  * ask). Six councils with their suburbs as a static, scannable grid, and a
- * button through to the full "Check your suburb" page.
+ * button through to the full areas page.
  */
 export function Areas() {
   return (

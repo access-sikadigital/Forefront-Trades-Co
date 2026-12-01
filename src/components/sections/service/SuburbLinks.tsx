@@ -13,7 +13,7 @@ export function SuburbLinks({ service }: { service: SuburbService }) {
   // A handful of chips would float in a wide empty column: give the heading the room and centre the row.
   const few = pages.length < 8;
   return (
-    <section className="relative bg-ink-950 py-16 text-white lg:py-20">
+    <section className="relative bg-purple py-16 text-white lg:py-20">
       <div className={cn("container-x grid gap-8 lg:grid-cols-12 lg:gap-12", few && "lg:items-center")}>
         <div className={few ? "lg:col-span-7" : "lg:col-span-4"}>
           <Reveal>

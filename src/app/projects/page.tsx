@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
 import { CopySections } from "@/components/sections/shared/CopySections";
+import { PageClose } from "@/components/sections/shared/PageClose";
 import { copyFor } from "@/content/page-copy";
 import { withCopyMeta } from "@/lib/copy-meta";
-import { FinalCta } from "@/components/sections/home/FinalCta";
-import { Testimonial } from "@/components/sections/home/Testimonial";
 import { ProjectGrid } from "@/components/sections/projects/ProjectSections";
 import { PageHero } from "@/components/sections/shared/PageHero";
 import { publicProjects, projectsHub } from "@/content/projects";
@@ -24,8 +23,7 @@ export default function ProjectsPage() {
       <PageHero hero={{ ...projectsHub.hero, title: [copy.h1], intro: copy.intro.join(" ") }} />
       <ProjectGrid projects={publicProjects} />
       <CopySections sections={copy.sections} startTone="cream" />
-      <Testimonial />
-      <FinalCta title={copy.cta?.title} text={copy.cta?.text} />
+      <PageClose faqs={copy.faqs} ctaText={copy.cta?.text} />
     </>
   );
 }

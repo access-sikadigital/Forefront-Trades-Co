@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { BlogList } from "@/components/sections/blog/BlogSections";
-import { FinalCta } from "@/components/sections/home/FinalCta";
+import { PageClose } from "@/components/sections/shared/PageClose";
 import { CopySections } from "@/components/sections/shared/CopySections";
 import { PageHero } from "@/components/sections/shared/PageHero";
 import { blogHub, posts } from "@/content/blog";
@@ -21,7 +21,7 @@ export default function BlogPage() {
       <PageHero hero={{ ...blogHub.hero, title: [copy.h1], intro: copy.intro.join(" ") }}>{null}</PageHero>
       <BlogList posts={posts} />
       <CopySections sections={copy.sections} startTone="cream" />
-      <FinalCta title={copy.cta?.title} text={copy.cta?.text} />
+      <PageClose faqs={copy.faqs} ctaText={copy.cta?.text} />
     </>
   );
 }

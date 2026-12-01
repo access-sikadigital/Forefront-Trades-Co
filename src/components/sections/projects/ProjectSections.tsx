@@ -89,7 +89,7 @@ export function ProjectStory({ project }: { project: Project }) {
 /** Before / after pairs, side by side (static: one motion language site-wide). */
 export function BeforeAfterPairs({ pairs }: { pairs: NonNullable<Project["beforeAfter"]> }) {
   return (
-    <section className="relative bg-ink-950 py-section text-white">
+    <section className="relative bg-purple py-section text-white">
       <div className="container-x">
         <SectionHeading light label="Before & after" title="Mid-build, and finished" />
         <div className="mt-12 space-y-10 lg:mt-16 lg:space-y-14">

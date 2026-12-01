@@ -3,6 +3,7 @@ import { CopySections } from "@/components/sections/shared/CopySections";
 import { copyFor } from "@/content/page-copy";
 import { withCopyMeta } from "@/lib/copy-meta";
 import Link from "next/link";
+import { PageClose } from "@/components/sections/shared/PageClose";
 import { EnquiryForm } from "@/components/forms/EnquiryForm";
 import { Reveal } from "@/components/motion/Reveal";
 import { Areas } from "@/components/sections/home/Areas";
@@ -70,9 +71,9 @@ export default function ContactPage() {
             </Reveal>
             <Reveal className="mt-8">
               <p className="text-base text-ink/70">
-                Not sure we build in your suburb?{" "}
+                We build across Melbourne and take on projects across Victoria.{" "}
                 <Link href="/areas/" className="font-semibold text-purple underline underline-offset-4 hover:text-orange">
-                  Check the list
+                  See our areas
                 </Link>
                 .
               </p>
@@ -86,6 +87,7 @@ export default function ContactPage() {
 
       <CopySections sections={copy.sections} startTone="cream" />
       <Areas />
+      <PageClose showCta={false} />
     </>
   );
 }

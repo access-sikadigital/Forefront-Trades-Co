@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { Reveal } from "@/components/motion/Reveal";
-import { SuburbChecker } from "@/components/sections/areas/SuburbChecker";
 import { ArrowIcon, Button, PhoneButton } from "@/components/ui/Button";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { serviceNav } from "@/config/site";
@@ -19,7 +18,7 @@ const popular = [
 export default function NotFound() {
   return (
     <>
-      <section className="relative overflow-hidden bg-ink-950 text-white">
+      <section className="relative overflow-hidden bg-purple-950 text-white">
         <HeroBackdrop src="/images/projects/footscray/alfresco.jpg" />
         <div className="container-x relative grid gap-12 pt-28 pb-16 sm:pt-32 lg:grid-cols-12 lg:items-end lg:pt-40 lg:pb-24">
           <div className="lg:col-span-7">
@@ -38,7 +37,7 @@ export default function NotFound() {
               </div>
             </Reveal>
           </div>
-          <Reveal className="rounded-[6px] bg-ink-950/80 p-6 ring-1 ring-white/10 backdrop-blur-md lg:col-span-5 lg:p-8">
+          <Reveal className="rounded-[6px] bg-purple-950/80 p-6 ring-1 ring-white/10 backdrop-blur-md lg:col-span-5 lg:p-8">
             <p className="label !text-[0.66rem] !tracking-[0.14em] text-white/60">Our services</p>
             <ul className="mt-4 border-t border-white/15">
               {serviceNav.map((s) => (
@@ -70,8 +69,10 @@ export default function NotFound() {
           </Reveal>
           <Reveal className="rounded-[6px] bg-white p-7 ring-1 ring-purple/8 lg:col-span-7 lg:p-9">
             <p className="font-display text-2xl leading-tight font-bold text-purple">Do we build in your suburb?</p>
-            <div className="mt-5">
-              <SuburbChecker />
+            <p className="mt-3 text-base text-ink/70">We build across Melbourne and take on projects across Victoria. Call us and we&rsquo;ll tell you straight away.</p>
+            <div className="mt-6 flex flex-wrap gap-3">
+              <PhoneButton variant="dark" />
+              <Button href="/areas/" variant="outline">See our areas</Button>
             </div>
           </Reveal>
         </div>

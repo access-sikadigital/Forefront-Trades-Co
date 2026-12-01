@@ -7,7 +7,7 @@ import { Eyebrow } from "@/components/ui/Eyebrow";
 /** Runtime error inside the site layout: say so plainly, offer a retry and a way out. */
 export default function Error({ retry }: { error: Error & { digest?: string }; retry: () => void }) {
   return (
-    <section className="relative bg-ink-950 text-white">
+    <section className="relative bg-purple-950 text-white">
       <div className="container-x pt-28 pb-20 sm:pt-32 lg:pt-40 lg:pb-28">
         <div className="max-w-3xl">
           <Eyebrow light as="h1" className="!text-[0.8rem] !tracking-[0.16em] text-white/90 sm:!text-[0.9rem]">

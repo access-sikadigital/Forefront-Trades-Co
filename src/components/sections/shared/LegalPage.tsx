@@ -7,7 +7,7 @@ import type { LegalDoc } from "@/content/legal";
 export function LegalPage({ doc, image }: { doc: LegalDoc; image: string }) {
   return (
     <>
-      <section className="relative overflow-hidden bg-ink-950 text-white">
+      <section className="relative overflow-hidden bg-purple-950 text-white">
         <HeroBackdrop src={image} />
         <div className="container-x relative pt-28 pb-14 sm:pt-32 lg:pt-36 lg:pb-24">
           <Reveal className="lg:max-w-[60%]">

@@ -217,10 +217,10 @@ function SplitSection({ extra }: { extra: Of<"split"> }) {
   );
 }
 
-/** Full-bleed photo feature on charcoal: photo left, copy and points right. */
+/** Full-bleed photo feature on brand purple: photo left, copy and points right. */
 function FeatureSection({ extra }: { extra: Of<"feature"> }) {
   return (
-    <section className="relative overflow-hidden bg-ink-950 text-white">
+    <section className="relative overflow-hidden bg-purple text-white">
       <div className="grid lg:grid-cols-2">
         <Reveal className="relative aspect-[4/3] lg:aspect-auto lg:min-h-[640px]">
           <Photo src={extra.image.src} alt={extra.image.alt} frame={1} vw={{ desktop: 50, mobile: 100 }} />
@@ -249,10 +249,10 @@ function FeatureSection({ extra }: { extra: Of<"feature"> }) {
   );
 }
 
-/** Room-by-room tour of one project: a draggable row of tall photos on charcoal. */
+/** Room-by-room tour of one project: a draggable row of tall photos on brand purple. */
 function TourSection({ extra }: { extra: Of<"tour"> }) {
   return (
-    <section className="relative overflow-hidden bg-ink-950 py-section text-white">
+    <section className="relative overflow-hidden bg-purple py-section text-white">
       <div className="container-x">
         <SectionHeading light label={extra.label} title={extra.title} intro={extra.intro} />
       </div>

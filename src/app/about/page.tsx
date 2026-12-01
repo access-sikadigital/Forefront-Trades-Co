@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
 import { CopySections } from "@/components/sections/shared/CopySections";
+import { PageClose } from "@/components/sections/shared/PageClose";
 import { copyFor } from "@/content/page-copy";
 import { withCopyMeta } from "@/lib/copy-meta";
-import { FinalCta } from "@/components/sections/home/FinalCta";
 import { AboutTeam } from "@/components/sections/pages/AboutSections";
-import { ServiceReviews } from "@/components/sections/service/ServiceReviews";
 import { PageHero } from "@/components/sections/shared/PageHero";
 import { about } from "@/content/pages";
 
@@ -23,8 +22,7 @@ export default function AboutPage() {
       <PageHero hero={{ ...about.hero, title: [copy.h1], intro: copy.intro.join(" ") }} />
       <CopySections sections={copy.sections} />
       <AboutTeam />
-      <ServiceReviews />
-      <FinalCta title={copy.cta?.title} text={copy.cta?.text} />
+      <PageClose faqs={copy.faqs} ctaText={copy.cta?.text} />
     </>
   );
 }
