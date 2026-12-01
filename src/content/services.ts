@@ -33,11 +33,6 @@ export type ServicePage = {
 
 // Quotes are verbatim from the clients' own video testimonials (see home.ts).
 const quotes = {
-  cassandra: {
-    text: "We were just hoping for a safe and dry home and what we got was a really beautiful home that we're very proud of.",
-    name: "Cassandra Fraser",
-    project: "Bathrooms, laundry & drainage · West Footscray",
-  },
   cassandraShort: {
     text: "They took an absolute disaster and turned it into something really beautiful.",
     name: "Cassandra Fraser",
@@ -239,7 +234,7 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
         { image: { src: "/images/projects/altona/laundry-sink.jpg", alt: "Black undermount laundry sink with pull-down mixer, Altona" }, suburb: "Altona", caption: "Black undermount sink and pull-down mixer", href: "/projects/altona/" },
         { image: { src: "/images/projects/footscray/laundry-tap.jpg", alt: "Brushed brass tap over a white sink with sage green tiles, Footscray" }, suburb: "Footscray", caption: "Brushed brass tap and sage green tiles", href: "/projects/footscray/" },
       ],
-      quotes: [quotes.chris, quotes.cassandra],
+      quotes: [quotes.chris, quotes.cassandraShort],
     },
     cost: {
       label: "Price factors",
@@ -435,7 +430,7 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
       title: "Fixing the basics first",
       // TODO(client): add photos of completed heritage and period-home projects. None are photographed yet.
       items: [],
-      quotes: [quotes.cassandra],
+      quotes: [quotes.cassandraShort],
     },
     cost: {
       label: "Price factors",
