@@ -66,7 +66,7 @@ export const consult = {
   credit: "If you choose Forefront as your builder, the consult fee is credited against your total bill. Terms are confirmed before you book.",
   /** One line for anywhere the fee needs stating in full. */
   summary:
-    "A home consult costs $250 + GST close to our Maribyrnong showroom, $350 + GST about 30 minutes away, $500 + GST about an hour away (metro) and $800 + GST further out or rural. It includes an inspection, advice and measurements, up to an hour. A consult at our Maribyrnong office and showroom is free.",
+    "A consult at our Maribyrnong office, with a walk-through of the showroom, is free. Home visits are always charged, including nearby ones: $250 + GST close to our showroom, $350 + GST about 30 minutes away, $500 + GST about an hour away (metro) and $800 + GST further out or rural. Every home visit includes an inspection, advice and measurements, up to an hour.",
 };
 
 /** What happens after someone enquires (shown beside every enquiry form). */

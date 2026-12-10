@@ -9,7 +9,7 @@ import { nextSteps } from "@/content/pricing";
 /**
  * Closing enquiry section from the owner's preview r5.2, on deep purple: heading
  * and call details beside the enquiry form, then what happens next (free first
- * call, then the paid in-depth consult if you go ahead) as a strip underneath.
+ * call, then the paid home consult if you go ahead) as a strip underneath.
  */
 // Client (1 Dec call): one headline on every page. Per-page titles are ignored on purpose.
 export function FinalCta({ text }: { title?: string; text?: string } = {}) {
