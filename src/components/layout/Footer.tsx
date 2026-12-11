@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { PhoneButton } from "@/components/ui/Button";
 import { Logo } from "@/components/ui/Logo";
 import { Logomark } from "@/components/ui/Logomark";
@@ -14,6 +15,8 @@ const approvedMarks = accreditations.filter((a) => a.approved);
 
 export function Footer() {
   const lenis = useLenis();
+  // Google Ads landing pages: contact details, licence and legal links only, no site nav (11 Dec 2026).
+  const isLanding = usePathname()?.startsWith("/lp/") ?? false;
 
   const toTop = () => (lenis ? lenis.scrollTo(0, { duration: 1.8 }) : window.scrollTo({ top: 0, behavior: "smooth" }));
 
@@ -41,6 +44,7 @@ export function Footer() {
             </div>
           </div>
 
+          {!isLanding && (
           <div className="grid grid-cols-2 gap-10 sm:grid-cols-3 lg:col-span-7">
             {footerNav.map((col) => (
               <div key={col.title}>
@@ -57,6 +61,7 @@ export function Footer() {
               </div>
             ))}
           </div>
+          )}
         </div>
 
         {/* Accreditations: each mark on its own white tile, as the logos are designed to sit */}
@@ -83,15 +88,19 @@ export function Footer() {
             <p>
               © {new Date().getFullYear()} {site.name} · Registered Builder {site.registeredBuilder}
             </p>
-            <span aria-hidden className="hidden lg:inline">
-              ·
-            </span>
-            <p>
-              Designed & developed by{" "}
-              <a href="https://sikadigital.com" target="_blank" rel="noopener" className="text-white/80 underline-offset-4 transition-colors hover:text-orange hover:underline">
-                Sika Digital
-              </a>
-            </p>
+            {!isLanding && (
+              <>
+                <span aria-hidden className="hidden lg:inline">
+                  ·
+                </span>
+                <p>
+                  Designed & developed by{" "}
+                  <a href="https://sikadigital.com" target="_blank" rel="noopener" className="text-white/80 underline-offset-4 transition-colors hover:text-orange hover:underline">
+                    Sika Digital
+                  </a>
+                </p>
+              </>
+            )}
           </div>
           <div className="flex flex-wrap items-center gap-6">
             {legalNav.map((l) => (
@@ -99,12 +108,16 @@ export function Footer() {
                 {l.label}
               </Link>
             ))}
-            <a href={site.socials.instagram} target="_blank" rel="noreferrer" className="hover:text-white">
-              Instagram
-            </a>
-            <a href={site.socials.facebook} target="_blank" rel="noreferrer" className="hover:text-white">
-              Facebook
-            </a>
+            {!isLanding && (
+              <>
+                <a href={site.socials.instagram} target="_blank" rel="noreferrer" className="hover:text-white">
+                  Instagram
+                </a>
+                <a href={site.socials.facebook} target="_blank" rel="noreferrer" className="hover:text-white">
+                  Facebook
+                </a>
+              </>
+            )}
             <button type="button" onClick={toTop} className="label inline-flex items-center gap-2 text-white/80 hover:text-orange">
               Back to top
               <span aria-hidden>↑</span>
