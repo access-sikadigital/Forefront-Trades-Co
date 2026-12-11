@@ -24,6 +24,9 @@ export function Header() {
   // hover/focus, so without this it stays open after a click while the mouse is still over it).
   const [dismissed, setDismissed] = useState<string | null>(null);
   const pathname = usePathname();
+  // Google Ads landing pages: logo, phone and the booking button only. No site nav or menu,
+  // so paid traffic isn't sent off around the site (client feedback, 11 Dec 2026).
+  const isLanding = pathname?.startsWith("/lp/") ?? false;
 
   // Close the menu on navigation.
   useEffect(() => {
@@ -90,11 +93,17 @@ export function Header() {
         )}
       >
         <div className="container-x flex h-20 items-center justify-between gap-6 lg:h-24">
-          <Link href="/" aria-label={`${site.name} — home`} className="relative z-[60] shrink-0">
-            <Logo className="w-[150px] lg:w-[178px]" wordColor={light || open ? "#fff" : "var(--color-purple)"} />
-          </Link>
+          {isLanding ? (
+            <span className="relative z-[60] shrink-0">
+              <Logo className="w-[150px] lg:w-[178px]" wordColor={light || open ? "#fff" : "var(--color-purple)"} />
+            </span>
+          ) : (
+            <Link href="/" aria-label={`${site.name} — home`} className="relative z-[60] shrink-0">
+              <Logo className="w-[150px] lg:w-[178px]" wordColor={light || open ? "#fff" : "var(--color-purple)"} />
+            </Link>
+          )}
 
-          <nav aria-label="Primary" className="hidden xl:block">
+          <nav aria-label="Primary" className={cn("hidden", !isLanding && "xl:block")}>
             <ul className="flex items-center gap-1">
               {mainNav.map((item) => (
                 <li key={item.href} className="group relative" onPointerEnter={() => dismissed === item.href && setDismissed(null)}>
@@ -157,7 +166,7 @@ export function Header() {
               aria-expanded={open}
               aria-controls="site-menu"
               aria-label={open ? "Close menu" : "Open menu"}
-              className="group relative flex size-12 items-center justify-center xl:hidden"
+              className={cn("group relative flex size-12 items-center justify-center xl:hidden", isLanding && "hidden")}
             >
               <span className="relative block h-3 w-7">
                 <span className={cn("absolute left-0 h-[2px] w-full bg-current transition-transform duration-500 ease-[var(--ease-expo)]", open ? "top-[5px] rotate-45" : "top-0")} />
