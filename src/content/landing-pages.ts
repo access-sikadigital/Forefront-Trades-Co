@@ -24,7 +24,7 @@ export type LandingPage = {
 /*
  * Written with the Copy Machine (direct-response-copy → copy-chief) for warm,
  * product-aware visitors from Google Ads and Meta. One action per page: book the
- * free first consultation (phone or video; the in-depth home consult is paid, owner preview r5.2). Each page takes its own angle so no sentence is shared:
+ * free first consultation (phone or video; the home consult is paid, owner preview r5.2). Each page takes its own angle so no sentence is shared:
  *   extensions  → we carry the drawings, engineering and council
  *   bathroom    → how long you're without it, and the order it's built in
  *   kitchen     → every finish chosen and priced before you sign (design offer)
@@ -96,7 +96,7 @@ export const landingPages: Record<LandingSlug, LandingPage> = {
     faqs: [
       {
         q: "Should we go up or build out the back?",
-        a: "That's the main question we answer at the in-depth consult. It comes down to your block, your budget and whether the house can carry a second storey, and we'll tell you which one we'd build.",
+        a: "That's the main question we answer at the home consult. It comes down to your block, your budget and whether the house can carry a second storey, and we'll tell you which one we'd build.",
       },
       {
         q: "Who handles the engineering and permits?",
