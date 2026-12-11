@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { Button } from "@/components/ui/Button";
+import { PhoneButton } from "@/components/ui/Button";
+import { BookButton } from "@/components/ui/BookButton";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { hero } from "@/content/home";
 import { fontsReady } from "@/lib/fonts-ready";
@@ -162,12 +163,10 @@ export function Hero() {
 
           <div className="mt-9 flex flex-wrap items-center gap-4 lg:mt-10">
             <div data-hero="cta" data-reveal>
-              <Button href={hero.primaryCta.href}>{hero.primaryCta.label}</Button>
+              <BookButton />
             </div>
             <div data-hero="cta" data-reveal>
-              <Button href={hero.secondaryCta.href} variant="outline-light">
-                {hero.secondaryCta.label}
-              </Button>
+              <PhoneButton variant="glass" />
             </div>
           </div>
 

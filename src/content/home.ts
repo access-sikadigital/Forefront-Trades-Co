@@ -22,8 +22,6 @@ export const hero = {
   title: ["Design & Construct Renovations", "& Extensions Across Melbourne"],
   intro:
     homeCopy.intro[0],
-  primaryCta: { label: "Explore our services", href: "#services" },
-  secondaryCta: { label: "Book a consultation", href: "/book-a-consultation/" },
   // TODO(client): confirm 4.9★ (public widget shows 39 reviews). Master Builders Victoria membership is stated in the owner's preview r5.2.
   proof: ["Registered Builder CDBU76389", "Master Builders Victoria member", "4.9★ from 39 Google reviews"],
   video: {
@@ -59,7 +57,6 @@ export const servicesHeading = {
   title: homeSection("Home renovations and extensions, planned as one project").title,
   // Starting prices: see PriceGuide / content/pricing.ts (owner preview r5.2).
   intro: "Every job goes on a fixed-price contract. Single rooms take 4–6 weeks on site. Full homes take 3–6 months.",
-  link: { label: "All services", href: "/home-renovations/" },
 };
 
 // Service order is fixed by the client: kitchen → bathroom → laundry → full home → extensions → heritage.

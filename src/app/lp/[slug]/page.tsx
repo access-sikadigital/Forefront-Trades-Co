@@ -1,6 +1,5 @@
 import { HeroBackdrop } from "@/components/sections/shared/HeroBackdrop";
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { copyFor } from "@/content/page-copy";
 import { withCopyMeta } from "@/lib/copy-meta";
@@ -9,7 +8,8 @@ import { Reveal } from "@/components/motion/Reveal";
 import { SplitLines } from "@/components/motion/SplitLines";
 import { Testimonial } from "@/components/sections/home/Testimonial";
 import { FaqSection } from "@/components/sections/shared/FaqSection";
-import { ArrowIcon } from "@/components/ui/Button";
+import { PhoneButton } from "@/components/ui/Button";
+import { BookButton } from "@/components/ui/BookButton";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Photo } from "@/components/ui/Photo";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -68,15 +68,9 @@ export default async function LandingPage(props: Props) {
                 ))}
               </Reveal>
             )}
-            <Reveal className="mt-8">
-              <Link href={lp.servicePath} className="label group inline-flex items-center gap-2.5 !text-[0.7rem] !tracking-[0.14em] text-white/80 hover:text-white">
-                More about this service
-                <ArrowIcon className="size-3.5 text-orange transition-transform duration-500 group-hover:translate-x-1" />
-              </Link>
-            </Reveal>
           </div>
           <Reveal className="lg:col-span-6">
-            <div className="rounded-t-[6px] bg-purple px-6 py-5 sm:px-8">
+            <div id="enquire" className="scroll-mt-28 rounded-t-[6px] bg-purple px-6 py-5 sm:px-8">
               <p className="font-display text-xl leading-tight font-semibold">{lp.form.title}</p>
               <p className="mt-1 text-sm text-white/75">{lp.form.intro}</p>
             </div>
@@ -130,8 +124,9 @@ export default async function LandingPage(props: Props) {
         </div>
       </section>
 
-      <Testimonial />
-      <FaqSection faqs={faqs} path={lp.servicePath} title="Before you book" />
+      {/* Ads traffic: one form (in the hero) + phone, no links into the main site (CTA cut-down, 11 Dec 2026). */}
+      <Testimonial exitLinks={false} />
+      <FaqSection faqs={faqs} path={lp.servicePath} title="Before you book" showServices={false} />
 
       <section className="relative bg-purple py-section text-white">
         <div className="container-x grid gap-10 lg:grid-cols-12 lg:items-center lg:gap-12">
@@ -143,8 +138,9 @@ export default async function LandingPage(props: Props) {
               <p className="text-lead text-white/75">{lp.form.intro}</p>
             </Reveal>
           </div>
-          <Reveal className="lg:col-span-7">
-            <EnquiryForm defaultService={lp.formService} />
+          <Reveal className="flex flex-wrap items-center gap-3 sm:gap-4 lg:col-span-7 lg:justify-end">
+            <BookButton />
+            <PhoneButton variant="glass" />
           </Reveal>
         </div>
       </section>

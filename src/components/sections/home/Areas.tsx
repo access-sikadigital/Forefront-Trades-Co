@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Reveal } from "@/components/motion/Reveal";
-import { Button } from "@/components/ui/Button";
+import { TextLink } from "@/components/ui/Button";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { serviceArea, suburbSlug } from "@/content/areas";
 import { areas } from "@/content/home";
@@ -14,7 +14,7 @@ export function Areas() {
   return (
     <section className="relative bg-cream py-section">
       <div className="container-x">
-        <SectionHeading label={areas.label} title={areas.title} intro={areas.text} action={<Button href={areas.link.href}>{areas.link.label}</Button>} />
+        <SectionHeading label={areas.label} title={areas.title} intro={areas.text} action={<TextLink href={areas.link.href}>{areas.link.label}</TextLink>} />
 
         <Reveal as="ul" stagger={0.06} className="mt-10 grid grid-cols-2 gap-px overflow-hidden rounded-[6px] bg-purple/10 lg:mt-16 lg:grid-cols-3">
           {serviceArea.map((c) => (

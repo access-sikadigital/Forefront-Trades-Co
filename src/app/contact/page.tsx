@@ -80,7 +80,9 @@ export default function ContactPage() {
             </Reveal>
           </div>
           <Reveal className="lg:col-span-7">
-            <EnquiryForm className="bg-cream-50" />
+            <div id="enquire" className="scroll-mt-28">
+              <EnquiryForm className="bg-cream-50" />
+            </div>
           </Reveal>
         </div>
       </section>

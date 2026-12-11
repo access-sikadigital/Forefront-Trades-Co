@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Reveal } from "@/components/motion/Reveal";
-import { ArrowIcon, Button } from "@/components/ui/Button";
+import { ArrowIcon, PhoneButton, TextLink } from "@/components/ui/Button";
+import { BookButton } from "@/components/ui/BookButton";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Photo } from "@/components/ui/Photo";
 import { HeroBackdrop } from "@/components/sections/shared/HeroBackdrop";
@@ -145,11 +146,12 @@ function PostBlock({ block, post }: { block: Block; post: Post }) {
         <div className="-mx-gutter mt-14 bg-purple px-gutter py-8 text-white sm:mx-0 sm:rounded-[6px] sm:p-9">
           <p className="font-display text-[clamp(1.3rem,1.1rem+0.8vw,1.8rem)] leading-snug font-semibold">{block.text}</p>
           <div className="mt-6 flex flex-wrap gap-3">
-            <Button href="/book-a-consultation/">Book a free consultation</Button>
-            <Button href={post.related.href} variant="outline-light" arrow={false}>
-              {post.related.label}
-            </Button>
+            <BookButton />
+            <PhoneButton variant="glass" />
           </div>
+          <TextLink href={post.related.href} light className="mt-6 inline-flex">
+            {post.related.label}
+          </TextLink>
         </div>
       );
   }
