@@ -3,7 +3,8 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { Button, PhoneButton } from "@/components/ui/Button";
+import { PhoneButton } from "@/components/ui/Button";
+import { BookButton } from "@/components/ui/BookButton";
 import { Logo } from "@/components/ui/Logo";
 import { MenuOverlay } from "@/components/layout/MenuOverlay";
 import { mainNav, site } from "@/config/site";
@@ -149,9 +150,7 @@ export function Header() {
 
           <div className="relative z-[60] flex items-center gap-3 sm:gap-5">
             <PhoneButton variant={light ? "glass" : "dark"} size="sm" magnetic={false} className="hidden md:inline-flex" />
-            <Button href="/book-a-consultation/" className="hidden h-12 px-5 sm:inline-flex sm:h-12 sm:px-5" arrow={false} magnetic={false}>
-              Book a free consultation
-            </Button>
+            <BookButton className="hidden h-12 px-5 sm:inline-flex sm:h-12 sm:px-5" arrow={false} magnetic={false} />
             <button
               type="button"
               onClick={() => setOpen((v) => !v)}

@@ -94,7 +94,7 @@ export const footerNav: { title: string; links: NavItem[] }[] = [
     title: "Resources",
     links: [
       { label: "Blog", href: "/blog/" },
-      { label: "Book a consultation", href: "/book-a-consultation/" },
+      { label: "Book a free consultation", href: "/book-a-consultation/" },
       { label: "Areas we service", href: "/areas/" },
       { label: "Contact", href: "/contact/" },
     ],

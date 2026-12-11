@@ -17,6 +17,7 @@ export function PageClose({
   ctaText,
   showFaqs = true,
   showCta = true,
+  exitLinks = true,
 }: {
   faqs?: Faq[];
   path?: string;
@@ -27,12 +28,14 @@ export function PageClose({
   showFaqs?: boolean;
   /** Off only where the enquiry form is already the top of the page (/contact/, /book-a-consultation/). */
   showCta?: boolean;
+  /** Off on the booking page: no review or service links leading away from the form. */
+  exitLinks?: boolean;
 }) {
   const list = faqs?.length ? faqs : commonFaqs;
   return (
     <>
-      <Testimonial />
-      {showFaqs && <FaqSection faqs={list} path={path} title={faqTitle} showServices={showServices} />}
+      <Testimonial exitLinks={exitLinks} />
+      {showFaqs && <FaqSection faqs={list} path={path} title={faqTitle} showServices={exitLinks && showServices} />}
       {showCta && <FinalCta text={ctaText} />}
     </>
   );

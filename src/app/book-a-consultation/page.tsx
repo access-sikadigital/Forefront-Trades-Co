@@ -1,20 +1,18 @@
 import type { Metadata } from "next";
 import { copyFor } from "@/content/page-copy";
 import { withCopyMeta } from "@/lib/copy-meta";
-import Link from "next/link";
 import { PageClose } from "@/components/sections/shared/PageClose";
 import { EnquiryForm } from "@/components/forms/EnquiryForm";
 import { Reveal } from "@/components/motion/Reveal";
 import { SplitLines } from "@/components/motion/SplitLines";
 import { GoogleRatingBadge } from "@/components/sections/home/GoogleReviews";
 import { HeroBackdrop } from "@/components/sections/shared/HeroBackdrop";
-import { ArrowIcon, PhoneButton } from "@/components/ui/Button";
+import { PhoneButton } from "@/components/ui/Button";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Icon } from "@/components/ui/Icon";
 import { Photo } from "@/components/ui/Photo";
 import { site } from "@/config/site";
 import { consult, nextSteps } from "@/content/pricing";
-import { googleReviews } from "@/content/reviews";
 
 export const metadata: Metadata = withCopyMeta("/book-a-consultation/", {
   title: "Book a Free Consultation",
@@ -36,13 +34,13 @@ const atVisit = [
 ];
 
 const quick = [
-  ...copy.faqs.map((f) => ({ ...f, href: "/design-and-construct/", link: "How design & construct works" })),
-  { q: "Is the consultation free?", a: "The first phone or video conversation is free, and so is a consult at our Maribyrnong office and showroom. A home consult is from $250 + GST depending on distance, and is credited against your total bill if you build with us.", href: "/faqs/", link: "More questions" },
-  { q: "Do I need plans first?", a: "No. Plenty of people start with an idea. We handle design, drafting and permits.", href: "/design-and-construct/", link: "Design & construct" },
-  { q: "Do you build in my suburb?", a: "Most of our work is in Melbourne's inner west and north, and we take on projects across Victoria. Call us and we'll tell you straight away.", href: "/areas/", link: "See our areas" },
+  ...copy.faqs,
+  { q: "Is the consultation free?", a: "The first phone or video conversation is free, and so is a consult at our Maribyrnong office and showroom. A home consult is from $250 + GST depending on distance, and is credited against your total bill if you build with us." },
+  { q: "Do I need plans first?", a: "No. Plenty of people start with an idea. We handle design, drafting and permits." },
+  { q: "Do you build in my suburb?", a: "Most of our work is in Melbourne's inner west and north, and we take on projects across Victoria. Call us and we'll tell you straight away." },
 ];
 
-/** Enquiry page: every "Book a free consultation" button on the site lands here. */
+/** Enquiry page: booking buttons land here from pages without their own form (blog posts, legal pages, ads). */
 export default function BookPage() {
   return (
     <>
@@ -86,7 +84,9 @@ export default function BookPage() {
               <p className="font-display text-[clamp(1.6rem,1.3rem+1vw,2.25rem)] leading-tight font-bold text-purple">Tell us about your project</p>
               <p className="mt-2 font-sans text-[1.0625rem] text-ink/65">The more you tell us, the more useful the first conversation is.</p>
             </div>
-            <EnquiryForm className="rounded-none ring-0" />
+            <div id="enquire" className="scroll-mt-28">
+              <EnquiryForm className="rounded-none ring-0" />
+            </div>
           </Reveal>
 
           <aside className="space-y-5 lg:sticky lg:top-28 lg:col-span-5">
@@ -114,7 +114,7 @@ export default function BookPage() {
             </Reveal>
 
             <Reveal className="rounded-[8px] bg-white p-6 ring-1 ring-purple/8 sm:p-8">
-              <GoogleRatingBadge score={site.rating.score} href={googleReviews.readAllUrl} />
+              <GoogleRatingBadge score={site.rating.score} />
               <blockquote className="mt-5 font-sans text-[1.0625rem] leading-relaxed text-ink">
                 &ldquo;The team was incredibly knowledgeable, taking time to explain the design options and material available.&rdquo;
               </blockquote>
@@ -131,23 +131,19 @@ export default function BookPage() {
           </aside>
         </div>
 
-        {/* Quick answers, each linking on */}
+        {/* Quick answers. No links out: this is the conversion page (CTA cut-down, 11 Dec 2026) */}
         <div className="container-x mt-16 lg:mt-20">
           <Reveal as="ul" stagger={0.08} className="grid gap-4 md:grid-cols-3 lg:gap-6">
             {quick.map((item) => (
               <li key={item.q} className="flex flex-col rounded-[8px] bg-white p-6 ring-1 ring-purple/8 sm:p-7">
                 <p className="font-display text-xl leading-tight font-bold text-purple">{item.q}</p>
                 <p className="mt-2 flex-1 font-sans text-[1.0625rem] leading-relaxed text-ink/75">{item.a}</p>
-                <Link href={item.href} className="group mt-5 inline-flex items-center gap-2 self-start font-sans text-base font-semibold text-purple hover:text-orange">
-                  {item.link}
-                  <ArrowIcon className="size-3.5 text-orange transition-transform duration-500 group-hover:translate-x-1" />
-                </Link>
               </li>
             ))}
           </Reveal>
         </div>
       </section>
-      <PageClose showCta={false} />
+      <PageClose showCta={false} exitLinks={false} />
     </>
   );
 }

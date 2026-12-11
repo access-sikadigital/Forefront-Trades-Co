@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Reveal } from "@/components/motion/Reveal";
-import { ArrowIcon, TextLink } from "@/components/ui/Button";
+import { ArrowIcon } from "@/components/ui/Button";
 import { Photo } from "@/components/ui/Photo";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { services, servicesHeading } from "@/content/home";
@@ -17,7 +17,6 @@ export function Services() {
           label={servicesHeading.label}
           title={servicesHeading.title}
           intro={servicesHeading.intro}
-          action={<TextLink href={servicesHeading.link.href}>{servicesHeading.link.label}</TextLink>}
         />
 
         <Reveal as="ul" stagger={0.08} className="mt-10 grid gap-3 sm:grid-cols-2 sm:gap-5 lg:mt-16 lg:grid-cols-3 lg:gap-6">

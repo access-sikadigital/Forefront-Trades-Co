@@ -24,7 +24,8 @@ type Video = (typeof testimonial.videos)[number];
  * preview; clicking opens the full video with sound in a lightbox (arrows step
  * through the others). Mobile: a swipeable row of the same cards.
  */
-export function Testimonial() {
+/** exitLinks: off on conversion pages (booking, ads), where the only ways on are the form and the phone. */
+export function Testimonial({ exitLinks = true }: { exitLinks?: boolean }) {
   const root = useRef<HTMLElement>(null);
   const [active, setActive] = useState<number | null>(null);
   const count = testimonial.videos.length;
@@ -62,10 +63,12 @@ export function Testimonial() {
             </Reveal>
           </div>
           <Reveal className="flex flex-col gap-6 lg:col-span-4 lg:col-start-9 lg:items-end lg:text-right">
-            <GoogleRatingBadge score={site.rating.score} href={googleReviews.readAllUrl} />
-            <TextLink href={testimonial.link.href} light>
-              {testimonial.link.label}
-            </TextLink>
+            <GoogleRatingBadge score={site.rating.score} href={exitLinks ? googleReviews.readAllUrl : undefined} />
+            {exitLinks && (
+              <TextLink href={testimonial.link.href} light>
+                {testimonial.link.label}
+              </TextLink>
+            )}
           </Reveal>
         </div>
       </div>

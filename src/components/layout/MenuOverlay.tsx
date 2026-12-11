@@ -7,6 +7,7 @@ import { Logomark } from "@/components/ui/Logomark";
 import { useLenis } from "@/components/providers/SmoothScroll";
 import { mainNav, site } from "@/config/site";
 import { gsap, useGSAP } from "@/lib/gsap";
+import { BOOK_LABEL, useBookHref } from "@/lib/book";
 import { cn } from "@/lib/utils";
 
 /**
@@ -22,6 +23,7 @@ export function MenuOverlay({ open, onClose }: { open: boolean; onClose: () => v
   const root = useRef<HTMLDivElement>(null);
   const tl = useRef<gsap.core.Timeline>(null);
   const lenis = useLenis();
+  const bookHref = useBookHref();
   const [expanded, setExpanded] = useState<string | null>(null);
   const uid = useId();
 
@@ -161,11 +163,20 @@ export function MenuOverlay({ open, onClose }: { open: boolean; onClose: () => v
         <div className="mt-auto flex flex-col gap-8 md:col-span-5 md:mt-0 md:justify-end">
           <div data-fade className="grid gap-3">
             <Link
-              href="/book-a-consultation/"
-              onClick={onClose}
+              href={bookHref}
+              onClick={(e) => {
+                // Same-page form: close the menu first (it holds the scroll), then glide to the form.
+                if (bookHref.startsWith("#")) {
+                  e.preventDefault();
+                  onClose();
+                  requestAnimationFrame(() => (lenis ? lenis.scrollTo(bookHref, { force: true }) : document.querySelector(bookHref)?.scrollIntoView()));
+                  return;
+                }
+                onClose();
+              }}
               className="label flex h-14 items-center justify-center rounded-[3px] bg-orange px-6 !text-[0.8rem] !tracking-[0.16em] text-white transition-colors hover:bg-white hover:text-purple"
             >
-              Book a free consultation
+              {BOOK_LABEL}
             </Link>
             <PhoneButton variant="light" magnetic={false} className="w-full justify-center" />
           </div>

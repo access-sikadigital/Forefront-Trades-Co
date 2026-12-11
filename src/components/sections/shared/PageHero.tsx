@@ -1,7 +1,8 @@
 import type { ReactNode } from "react";
 import { Reveal } from "@/components/motion/Reveal";
 import { SplitLines } from "@/components/motion/SplitLines";
-import { Button, PhoneButton } from "@/components/ui/Button";
+import { PhoneButton } from "@/components/ui/Button";
+import { BookButton } from "@/components/ui/BookButton";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { HeroBackdrop } from "@/components/sections/shared/HeroBackdrop";
 
@@ -46,7 +47,7 @@ export function PageHero({ hero, children }: { hero: HeroData; children?: ReactN
           {children ?? (
             <Reveal stagger={0.08} className="mt-9 flex flex-wrap items-center gap-3 sm:gap-4">
               <div>
-                <Button href="/book-a-consultation/">Book a free consultation</Button>
+                <BookButton />
               </div>
               <div>
                 <PhoneButton variant="glass" />

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { plainLink } from "@/components/sections/service/SuburbLinks";
 import { PageClose } from "@/components/sections/shared/PageClose";
 import { Reveal } from "@/components/motion/Reveal";
 import { SplitLines } from "@/components/motion/SplitLines";
@@ -8,7 +9,6 @@ import { ServiceFocus } from "@/components/sections/service/ServiceFocus";
 import { PageHero } from "@/components/sections/shared/PageHero";
 import { ArrowIcon } from "@/components/ui/Button";
 import { Eyebrow } from "@/components/ui/Eyebrow";
-import { Icon } from "@/components/ui/Icon";
 import { Photo } from "@/components/ui/Photo";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { suburbLocal, type SuburbService } from "@/content/suburb-local";
@@ -127,50 +127,39 @@ export function SuburbPageTemplate({ service, suburb }: { service: SuburbService
 
       {!copy && <ServiceCost page={pillar} />}
 
-      {/* Links across (Blueprint §6): the suburb's other pages, the pillar, the neighbours */}
-      <section className="relative bg-white py-section">
-        <div className="container-x grid gap-10 lg:grid-cols-12 lg:gap-12">
-          <div className="lg:col-span-4">
-            <Reveal>
-              <Eyebrow>More for {name}</Eyebrow>
-            </Reveal>
-            <SplitLines as="h2" className="mt-6 text-h2 text-purple">
-              Also in {name}.
-            </SplitLines>
-          </div>
-          <div className="grid gap-8 sm:grid-cols-2 lg:col-span-7 lg:col-start-6">
-            <Reveal as="ul" stagger={0.05} className="space-y-2">
-              <li className="label !text-[0.62rem] !tracking-[0.14em] text-purple/60">Services here</li>
+      {/* Links across (Blueprint §6): the suburb's other pages, the pillar, the neighbours.
+          Kept for SEO as quiet text links, not buttons (CTA cut-down, 11 Dec 2026). */}
+      <section className="relative border-t border-purple/10 bg-cream-50 py-12 lg:py-14">
+        <div className="container-x grid gap-8 sm:grid-cols-2 lg:gap-12">
+          <Reveal>
+            <Eyebrow>Also in {name}</Eyebrow>
+            <ul className="mt-4 space-y-2 text-base">
               {[...(isHub ? [] : [{ href: suburbHubPath(suburb), label: `Renovations & Extensions in ${name}` }]), ...siblings.filter((s) => s.service !== "home-renovations").map((s) => ({ href: s.path, label: `${serviceLabel[s.service]} in ${name}` })), { href: pillar.path, label: `${pillar.name} across Melbourne` }].map((l) => (
                 <li key={l.href}>
-                  <Link href={l.href} className="group flex items-center justify-between gap-4 border-b border-purple/10 py-3 font-display text-base font-semibold text-purple hover:text-orange">
+                  <Link href={l.href} className={plainLink}>
                     {l.label}
-                    <ArrowIcon className="size-3.5 shrink-0 text-orange transition-transform duration-500 group-hover:translate-x-1" />
                   </Link>
                 </li>
               ))}
-            </Reveal>
-            <Reveal as="ul" stagger={0.05} className="space-y-2">
-              <li className="label !text-[0.62rem] !tracking-[0.14em] text-purple/60">Nearby suburbs</li>
+            </ul>
+          </Reveal>
+          <Reveal>
+            <Eyebrow>Nearby suburbs</Eyebrow>
+            <ul className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-base">
               {neighbours.map((s) => (
                 <li key={s}>
-                  <Link href={suburbHubPath(s)} className="group flex items-center justify-between gap-4 border-b border-purple/10 py-3 font-display text-base font-semibold text-purple hover:text-orange">
-                    <span className="flex items-center gap-2.5">
-                      <Icon name="location_on" className="size-4 text-orange" />
-                      {suburbName(s)}
-                    </span>
-                    <ArrowIcon className="size-3.5 shrink-0 text-orange transition-transform duration-500 group-hover:translate-x-1" />
+                  <Link href={suburbHubPath(s)} className={plainLink}>
+                    {suburbName(s)}
                   </Link>
                 </li>
               ))}
               <li>
-                <Link href="/areas/" className="group flex items-center justify-between gap-4 py-3 font-display text-base font-semibold text-purple hover:text-orange">
+                <Link href="/areas/" className={plainLink}>
                   All 42 suburbs
-                  <ArrowIcon className="size-3.5 shrink-0 text-orange transition-transform duration-500 group-hover:translate-x-1" />
                 </Link>
               </li>
-            </Reveal>
-          </div>
+            </ul>
+          </Reveal>
         </div>
       </section>
 

@@ -1,6 +1,6 @@
 import { Reveal } from "@/components/motion/Reveal";
 import { PriceTable } from "@/components/sections/shared/PriceTable";
-import { Button } from "@/components/ui/Button";
+import { BookButton } from "@/components/ui/BookButton";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { consult, consultPriced, inclGst, money, priceCopy, rangeNote, ranges, startingPrices, type PricedRoom } from "@/content/pricing";
 
@@ -18,7 +18,6 @@ function pricingFor(path: string): Pricing | null {
   return null;
 }
 
-const cta = "/book-a-consultation/";
 
 function ConsultFee() {
   return (
@@ -63,7 +62,7 @@ export function ServicePricing({ path }: { path: string }) {
               </p>
               <p className="mt-3 flex-1 text-base leading-relaxed text-ink/75">{consultPriced[pricing.basis]}</p>
               <div className="mt-6">
-                <Button href={cta}>Book a consultation</Button>
+                <BookButton />
               </div>
             </div>
             <ConsultFee />
@@ -118,9 +117,6 @@ export function ServicePricing({ path }: { path: string }) {
           <div className="flex min-w-0 flex-col rounded-[6px] bg-white p-6 ring-1 ring-purple/8 sm:p-7">
             <p className="label !text-[0.66rem] !tracking-[0.14em] text-purple/60">More than one space</p>
             <p className="mt-3 flex-1 text-base leading-relaxed text-ink/75">{priceCopy.package}</p>
-            <div className="mt-6">
-              <Button href={cta}>Ask about a package</Button>
-            </div>
           </div>
         </Reveal>
       </div>

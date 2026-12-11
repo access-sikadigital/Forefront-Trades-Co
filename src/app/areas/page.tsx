@@ -6,7 +6,8 @@ import { PageClose } from "@/components/sections/shared/PageClose";
 import { Reveal } from "@/components/motion/Reveal";
 import { SplitLines } from "@/components/motion/SplitLines";
 import { HeroBackdrop } from "@/components/sections/shared/HeroBackdrop";
-import { ArrowIcon, Button, PhoneButton } from "@/components/ui/Button";
+import { ArrowIcon, PhoneButton } from "@/components/ui/Button";
+import { BookButton } from "@/components/ui/BookButton";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Icon } from "@/components/ui/Icon";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -57,7 +58,7 @@ export default function AreasPage() {
             <p className="mt-3 text-base text-ink/70">These are the suburbs we build in most, but we take on projects across Victoria. Call us and we&rsquo;ll tell you straight away.</p>
             <div className="mt-6 flex flex-wrap gap-3">
               <PhoneButton variant="dark" />
-              <Button href="/book-a-consultation/" variant="outline">Book a consultation</Button>
+              <BookButton variant="outline" />
             </div>
           </Reveal>
         </div>
@@ -115,7 +116,7 @@ export default function AreasPage() {
             </div>
             <div className="flex flex-wrap gap-3">
               <PhoneButton variant="light" />
-              <Button href="/book-a-consultation/">Book a free consultation</Button>
+              <BookButton />
             </div>
           </Reveal>
         </div>
